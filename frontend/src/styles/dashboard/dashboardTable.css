@@ -1,0 +1,150 @@
+/*==================================================
+CARD
+==================================================*/
+
+.activity-card {
+
+    margin-top: 40px;
+
+    background: #FFFFFF;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 15px 35px rgba(15, 23, 42, .06);
+
+}
+
+/*==================================================
+HEADER
+==================================================*/
+
+.activity-header {
+
+    margin-bottom: 25px;
+
+}
+
+.activity-header h2 {
+
+    font-size: 28px;
+
+    color: #0F172A;
+
+    margin-bottom: 8px;
+
+}
+
+.activity-header p {
+
+    color: #64748B;
+
+}
+
+/*==================================================
+TABLA
+==================================================*/
+
+.activity-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.activity-table thead {
+
+    background: #F8FAFC;
+
+}
+
+.activity-table th {
+
+    text-align: left;
+
+    padding: 16px;
+
+    font-size: 15px;
+
+    color: #475569;
+
+    border-bottom: 2px solid #E2E8F0;
+
+}
+
+.activity-table td {
+
+    padding: 18px 16px;
+
+    border-bottom: 1px solid #E2E8F0;
+
+    color: #334155;
+
+}
+
+.activity-table tbody tr {
+
+    transition: .25s;
+
+}
+
+.activity-table tbody tr:hover {
+
+    background: #F8FAFC;
+
+}
+
+/*==================================================
+ESTADOS
+==================================================*/
+
+.status {
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+.success {
+
+    background: #DCFCE7;
+
+    color: #15803D;
+
+}
+
+.warning {
+
+    background: #FEF3C7;
+
+    color: #B45309;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:900px) {
+
+    .activity-card {
+
+        overflow-x: auto;
+
+    }
+
+    .activity-table {
+
+        min-width: 800px;
+
+    }
+
+}

@@ -1,0 +1,193 @@
+/* =========================================================
+   PADRONES - ESTILOS GLOBALES
+   Compartido por Turístico, Autocolectivo, Regular,
+   Privado y Trabajadores.
+========================================================= */
+
+:root {
+    --padron-primary: #1769d2;
+    --padron-primary-dark: #1054ad;
+    --padron-primary-light: #eaf3ff;
+
+    --padron-success: #16834a;
+    --padron-success-light: #eaf8f0;
+
+    --padron-danger: #c93636;
+    --padron-danger-light: #fff0f0;
+
+    --padron-warning: #b7791f;
+    --padron-warning-light: #fff8e8;
+
+    --padron-text: #243247;
+    --padron-text-secondary: #64748b;
+    --padron-muted: #94a3b8;
+
+    --padron-border: #e2e8f0;
+    --padron-border-strong: #cbd5e1;
+
+    --padron-background: #f5f7fb;
+    --padron-surface: #ffffff;
+
+    --padron-radius-sm: 8px;
+    --padron-radius: 12px;
+    --padron-radius-lg: 16px;
+
+    --padron-shadow:
+        0 2px 8px rgba(15, 23, 42, 0.04);
+
+    --padron-shadow-card:
+        0 4px 16px rgba(15, 23, 42, 0.06);
+
+    --padron-transition: 0.2s ease;
+}
+
+/* CONTENEDORES GENERALES */
+
+.lista-padrones,
+.detalle-padron,
+.formulario-padron {
+    width: 100%;
+    min-width: 0;
+    color: var(--padron-text);
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.lista-padrones *,
+.detalle-padron *,
+.formulario-padron * {
+    box-sizing: border-box;
+}
+
+/* BOTONES COMPARTIDOS */
+
+.lista-padrones button,
+.detalle-padron button,
+.formulario-padron button {
+    font-family: inherit;
+    cursor: pointer;
+    transition:
+        background var(--padron-transition),
+        color var(--padron-transition),
+        border-color var(--padron-transition),
+        box-shadow var(--padron-transition),
+        transform var(--padron-transition);
+}
+
+.lista-padrones button:disabled,
+.detalle-padron button:disabled,
+.formulario-padron button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.lista-padrones button:focus-visible,
+.detalle-padron button:focus-visible,
+.formulario-padron button:focus-visible {
+    outline: 3px solid rgba(23, 105, 210, 0.2);
+    outline-offset: 2px;
+}
+
+/* MENSAJES */
+
+.lista-padrones__error,
+.formulario-padron__error,
+.detalle-padron__mensaje--error {
+    padding: 13px 16px;
+    border: 1px solid #fecaca;
+    border-radius: var(--padron-radius);
+    background: var(--padron-danger-light);
+    color: #991b1b;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.formulario-padron__aviso-rutas {
+    padding: 12px 15px;
+    border: 1px solid #f4d28c;
+    border-radius: var(--padron-radius-sm);
+    background: var(--padron-warning-light);
+    color: #8a5a12;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ESTADOS */
+
+.lista-padrones__estado,
+.detalle-padron__estado,
+.detalle-padron__vehiculo-estado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: fit-content;
+    padding: 6px 11px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.lista-padrones__estado--activo,
+.detalle-padron__estado--activo {
+    color: var(--padron-success);
+    background: var(--padron-success-light);
+}
+
+.lista-padrones__estado--inactivo,
+.detalle-padron__estado--inactivo {
+    color: var(--padron-danger);
+    background: var(--padron-danger-light);
+}
+
+/* SPINNER */
+
+.detalle-padron__estado-carga {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 260px;
+    color: var(--padron-text-secondary);
+    font-size: 14px;
+}
+
+.detalle-padron__spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid #dbeafe;
+    border-top-color: var(--padron-primary);
+    border-radius: 50%;
+    animation: padron-girar 0.8s linear infinite;
+}
+
+@keyframes padron-girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* RESPONSIVE GLOBAL */
+
+@media (max-width: 768px) {
+
+    .lista-padrones,
+    .detalle-padron,
+    .formulario-padron {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .lista-padrones *,
+    .detalle-padron *,
+    .formulario-padron * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

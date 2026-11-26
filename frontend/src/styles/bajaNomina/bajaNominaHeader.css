@@ -1,0 +1,244 @@
+/* ==========================================================
+   HEADER BAJA NOMINA
+========================================================== */
+.baja-nomina-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 24px;
+
+    margin-bottom: 24px;
+
+}
+
+/* ==========================================================
+   TITULO
+========================================================== */
+.baja-nomina-header-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+.baja-nomina-title-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F1FB;
+
+    color: #1976D2;
+
+    font-size: 23px;
+
+}
+
+
+.baja-nomina-header-title h1 {
+
+    margin: 0;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    color: #1E293B;
+
+}
+
+
+.baja-nomina-header-title p {
+
+    margin: 5px 0 0;
+
+    color: #64748B;
+
+    font-size: 14px;
+
+}
+
+
+.baja-nomina-header-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+/* ==========================================================
+   RESUMEN
+========================================================== */
+.baja-nomina-resumen {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+.baja-nomina-stat {
+
+    min-width: 125px;
+
+    height: 68px;
+
+    padding: 10px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .07);
+
+}
+
+
+.baja-nomina-stat-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F1FB;
+
+    color: #1976D2;
+
+}
+
+
+.baja-nomina-stat strong {
+
+    display: block;
+
+    font-size: 20px;
+
+    color: #1E293B;
+
+}
+
+
+.baja-nomina-stat span {
+
+    display: block;
+
+    margin-top: 1px;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+.baja-nomina-btn-nuevo {
+
+    border: none;
+
+    border-radius: 9px;
+
+    padding: 12px 17px;
+
+    background: #1976D2;
+
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+
+}
+
+
+.baja-nomina-btn-nuevo:hover {
+
+    background: #1565C0;
+
+}
+
+
+@media (max-width: 900px) {
+
+    .baja-nomina-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .baja-nomina-header-right {
+
+        width: 100%;
+
+        justify-content: space-between;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .baja-nomina-header-right {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .baja-nomina-btn-nuevo {
+
+        justify-content: center;
+
+    }
+
+}

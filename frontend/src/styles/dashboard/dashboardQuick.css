@@ -1,0 +1,237 @@
+/*==================================================
+QUICK ACTIONS
+==================================================*/
+
+.quick-actions {
+
+    margin-top: 40px;
+
+}
+
+.quick-actions h2 {
+
+    font-size: 28px;
+
+    color: #1E293B;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+
+}
+
+/*==================================================
+GRID
+==================================================*/
+
+.quick-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+
+}
+
+/*==================================================
+CARD
+==================================================*/
+
+.quick-card {
+
+    background: #FFFFFF;
+
+    border-radius: 22px;
+
+    padding: 30px 25px;
+
+    cursor: pointer;
+
+    transition: .35s;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(226, 232, 240, .8);
+
+    box-shadow:
+
+        0 12px 30px rgba(15, 23, 42, .06);
+
+}
+
+/*==================================================
+EFECTO SUPERIOR
+==================================================*/
+
+.quick-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    width: 100%;
+
+    height: 5px;
+
+    background: linear-gradient(90deg,
+
+            #1565C0,
+
+            #42A5F5);
+
+}
+
+/*==================================================
+HOVER
+==================================================*/
+
+.quick-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+
+        0 20px 45px rgba(15, 23, 42, .12);
+
+}
+
+/*==================================================
+ICONO
+==================================================*/
+
+.quick-icon {
+
+    width: 72px;
+
+    height: 72px;
+
+    border-radius: 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #FFFFFF;
+
+    font-size: 30px;
+
+    margin-bottom: 22px;
+
+    transition: .35s;
+
+}
+
+.quick-card:hover .quick-icon {
+
+    transform: rotate(-8deg) scale(1.08);
+
+}
+
+/*==================================================
+TITULO
+==================================================*/
+
+.quick-card h3 {
+
+    font-size: 22px;
+
+    color: #0F172A;
+
+    margin-bottom: 10px;
+
+    font-weight: 700;
+
+}
+
+/*==================================================
+DESCRIPCION
+==================================================*/
+
+.quick-card p {
+
+    color: #64748B;
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+}
+
+/*==================================================
+ANIMACION BRILLO
+==================================================*/
+
+.quick-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: -100%;
+
+    left: -70%;
+
+    width: 60%;
+
+    height: 300%;
+
+    background: rgba(255, 255, 255, .18);
+
+    transform: rotate(25deg);
+
+    transition: .8s;
+
+}
+
+.quick-card:hover::after {
+
+    left: 170%;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:1200px) {
+
+    .quick-grid {
+
+        grid-template-columns:
+
+            repeat(2, 1fr);
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .quick-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .quick-card {
+
+        padding: 25px;
+
+    }
+
+    .quick-actions h2 {
+
+        font-size: 24px;
+
+    }
+
+}

@@ -1,0 +1,713 @@
+/* =========================================================
+   FORMULARIO TARJETA TUC
+   ========================================================= */
+
+.tarjeta-tuc-form {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.tarjeta-tuc-form .form-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(12, 1fr);
+
+    gap: 18px;
+
+}
+
+
+/* =========================================================
+   COLUMNAS
+   ========================================================= */
+
+.tarjeta-tuc-form .col-4 {
+
+    grid-column: span 4;
+
+}
+
+
+.tarjeta-tuc-form .col-6 {
+
+    grid-column: span 6;
+
+}
+
+
+.tarjeta-tuc-form .col-8 {
+
+    grid-column: span 8;
+
+}
+
+
+.tarjeta-tuc-form .col-12 {
+
+    grid-column: span 12;
+
+}
+
+
+/* =========================================================
+   GRUPO DEL CAMPO
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   INPUT Y SELECT
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group input,
+.tarjeta-tuc-form .floating-group select {
+
+    width: 100%;
+
+    height: 58px;
+
+    box-sizing: border-box;
+
+    padding: 22px 45px 6px 52px;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    outline: none;
+
+    font-size: 15px;
+
+    color: #1F2937;
+
+    transition:
+
+        border-color .2s ease,
+
+        box-shadow .2s ease,
+
+        background .2s ease;
+
+}
+
+
+/* =========================================================
+   INPUT
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group input {
+
+    appearance: none;
+
+}
+
+
+/* =========================================================
+   SELECT
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group select {
+
+    cursor: pointer;
+
+    appearance: auto;
+
+}
+
+
+/* =========================================================
+   SELECT DESHABILITADO
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group select:disabled,
+.tarjeta-tuc-form .floating-group input:disabled {
+
+    background: #F8FAFC;
+
+    color: #94A3B8;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group label {
+
+    position: absolute;
+
+    left: 52px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #64748B;
+
+    font-size: 14px;
+
+    pointer-events: none;
+
+    transition: all .2s ease;
+
+    background: transparent;
+
+    z-index: 2;
+
+}
+
+
+/* =========================================================
+   LABEL INPUT CON VALOR
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group input:not(:placeholder-shown)+label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    color: #64748B;
+
+}
+
+
+/* =========================================================
+   LABEL INPUT EN FOCUS
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group input:focus+label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    color: #2563EB;
+
+}
+
+
+/* =========================================================
+   LABEL SELECT
+   =========================================================
+
+   IMPORTANTE:
+   Los select siempre tienen el label arriba.
+   Esto evita la superposición que aparecía
+   en la imagen.
+   */
+
+.tarjeta-tuc-form .floating-group select+label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    color: #64748B;
+
+}
+
+
+/* =========================================================
+   SELECT EN FOCUS
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group select:focus+label {
+
+    color: #2563EB;
+
+}
+
+
+/* =========================================================
+   ICONOS
+   ========================================================= */
+
+.tarjeta-tuc-form .field-icon {
+
+    position: absolute;
+
+    left: 18px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #64748B;
+
+    font-size: 17px;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   ICONO DE BÚSQUEDA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-search-icon {
+
+    position: absolute;
+
+    right: 18px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94A3B8;
+
+    font-size: 15px;
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.tarjeta-tuc-form .floating-group input:focus,
+.tarjeta-tuc-form .floating-group select:focus {
+
+    border-color: #93B4E8;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, .08);
+
+}
+
+
+/* =========================================================
+   FECHA AUTOMÁTICA
+   ========================================================= */
+
+.tarjeta-tuc-form .readonly-group {
+
+    background: #F8FAFC;
+
+    border-radius: 16px;
+
+}
+
+
+.tarjeta-tuc-form .readonly-value {
+
+    width: 100%;
+
+    height: 58px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    padding:
+
+        0 45px 12px 52px;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 16px;
+
+    background: #F8FAFC;
+
+    color: #475569;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   LABEL FECHA
+   ========================================================= */
+
+.tarjeta-tuc-form .readonly-group label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    color: #64748B;
+
+}
+
+
+/* =========================================================
+   AUTOCOMPLETADO EMPRESA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-autocomplete {
+
+    z-index: 20;
+
+}
+
+
+/* =========================================================
+   LISTA DE SUGERENCIAS
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencias {
+
+    position: absolute;
+
+    top: calc(100% + 7px);
+
+    left: 0;
+
+    width: 100%;
+
+    max-height: 300px;
+
+    overflow-y: auto;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 15px 35px rgba(15,
+            23,
+            42,
+            .12);
+
+    padding: 6px;
+
+    z-index: 100;
+
+}
+
+
+/* =========================================================
+   SUGERENCIA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: transparent;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: background .2s ease;
+
+}
+
+
+/* =========================================================
+   HOVER SUGERENCIA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia:hover {
+
+    background: #F1F5F9;
+
+}
+
+
+/* =========================================================
+   ICONO EMPRESA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #EFF6FF;
+
+    color: #2563EB;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   INFORMACIÓN EMPRESA
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia-info {
+
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+/* =========================================================
+   RAZÓN SOCIAL
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia-info strong {
+
+    color: #1E293B;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+}
+
+
+/* =========================================================
+   RUC
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sugerencia-info span {
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   SIN RESULTADOS
+   ========================================================= */
+
+.tarjeta-tuc-form .empresa-sin-resultados {
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: #94A3B8;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+.tarjeta-tuc-form .form-buttons {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 24px;
+
+    padding-top: 4px;
+
+}
+
+
+/* =========================================================
+   CANCELAR
+   ========================================================= */
+
+.tarjeta-tuc-form .btn-cancel {
+
+    height: 44px;
+
+    padding: 0 24px;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 12px;
+
+    background: #FFFFFF;
+
+    color: #475569;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.tarjeta-tuc-form .btn-cancel:hover {
+
+    background: #F8FAFC;
+
+    border-color: #CBD5E1;
+
+}
+
+
+/* =========================================================
+   GUARDAR
+   ========================================================= */
+
+.tarjeta-tuc-form .btn-save {
+
+    height: 44px;
+
+    padding: 0 24px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #2563EB;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.tarjeta-tuc-form .btn-save:hover {
+
+    background: #1D4ED8;
+
+}
+
+
+.tarjeta-tuc-form .btn-save:disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .tarjeta-tuc-form .col-4,
+    .tarjeta-tuc-form .col-6,
+    .tarjeta-tuc-form .col-8 {
+
+        grid-column: span 6;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .tarjeta-tuc-form .col-4,
+    .tarjeta-tuc-form .col-6,
+    .tarjeta-tuc-form .col-8,
+    .tarjeta-tuc-form .col-12 {
+
+        grid-column: span 12;
+
+    }
+
+
+    .tarjeta-tuc-form .form-buttons {
+
+        flex-direction: column-reverse;
+
+        width: 100%;
+
+    }
+
+
+    .tarjeta-tuc-form .btn-cancel,
+    .tarjeta-tuc-form .btn-save {
+
+        width: 100%;
+
+    }
+
+}

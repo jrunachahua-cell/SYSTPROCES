@@ -1,0 +1,318 @@
+/*==================================================
+VIDEO
+==================================================*/
+
+.video-background {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100vh;
+
+    overflow: hidden;
+
+}
+
+/*==================================================
+VIDEO
+==================================================*/
+
+.background-video {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: 0;
+
+    transition: opacity 2s ease-in-out;
+
+}
+
+.background-video.active {
+
+    opacity: 1;
+
+}
+
+/*==================================================
+CAPA
+==================================================*/
+
+.video-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        linear-gradient(120deg,
+
+            rgba(5, 25, 60, .78),
+
+            rgba(21, 101, 192, .55),
+
+            rgba(0, 0, 0, .18));
+
+    z-index: 2;
+
+}
+
+/*==================================================
+LUCES
+==================================================*/
+
+.glow {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+}
+
+.glow1 {
+
+    width: 350px;
+
+    height: 350px;
+
+    background: #1976D2;
+
+    top: -120px;
+
+    right: -100px;
+
+    opacity: .35;
+
+}
+
+.glow2 {
+
+    width: 300px;
+
+    height: 300px;
+
+    background: #64B5F6;
+
+    bottom: -120px;
+
+    left: 10%;
+
+    opacity: .25;
+
+}
+
+/*==================================================
+PARTÍCULAS
+==================================================*/
+.particles {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 3;
+
+}
+
+.particles span {
+
+    position: absolute;
+
+    width: 5px;
+
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    opacity: .30;
+
+    animation: floating 8s infinite ease-in-out;
+
+}
+
+.particles span:nth-child(1) {
+    top: 10%;
+    left: 10%;
+}
+
+.particles span:nth-child(2) {
+    top: 20%;
+    left: 25%;
+}
+
+.particles span:nth-child(3) {
+    top: 35%;
+    left: 45%;
+}
+
+.particles span:nth-child(4) {
+    top: 15%;
+    left: 70%;
+}
+
+.particles span:nth-child(5) {
+    top: 55%;
+    left: 15%;
+}
+
+.particles span:nth-child(6) {
+    top: 75%;
+    left: 35%;
+}
+
+.particles span:nth-child(7) {
+    top: 82%;
+    left: 65%;
+}
+
+.particles span:nth-child(8) {
+    top: 62%;
+    left: 80%;
+}
+
+.particles span:nth-child(9) {
+    top: 25%;
+    left: 88%;
+}
+
+.particles span:nth-child(10) {
+    top: 45%;
+    left: 60%;
+}
+
+.particles span:nth-child(11) {
+    top: 15%;
+    left: 50%;
+}
+
+.particles span:nth-child(12) {
+    top: 72%;
+    left: 90%;
+}
+
+.particles span:nth-child(13) {
+    top: 8%;
+    left: 38%;
+}
+
+.particles span:nth-child(14) {
+    top: 48%;
+    left: 8%;
+}
+
+.particles span:nth-child(15) {
+    top: 92%;
+    left: 20%;
+}
+
+.particles span:nth-child(16) {
+    top: 88%;
+    left: 55%;
+}
+
+.particles span:nth-child(17) {
+    top: 30%;
+    left: 95%;
+}
+
+.particles span:nth-child(18) {
+    top: 58%;
+    left: 48%;
+}
+
+/*==================================================
+TEXTO
+==================================================*/
+
+.video-text {
+
+    position: absolute;
+
+    left: 8%;
+
+    bottom: 10%;
+
+    width: 600px;
+
+    color: white;
+
+    z-index: 20;
+
+}
+
+.video-text small {
+
+    font-size: 22px;
+
+    opacity: .85;
+
+}
+
+.video-text h1 {
+
+    font-size: 70px;
+
+    margin: 10px 0;
+
+    font-weight: 700;
+
+}
+
+.video-text h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+
+    font-weight: 400;
+
+}
+
+.video-text p {
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    opacity: .92;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media (max-width:1100px) {
+
+    .video-background {
+
+        display: none;
+
+    }
+
+    .video-overlay {
+
+        display: none;
+
+    }
+
+    .video-text {
+
+        display: none;
+
+    }
+
+}

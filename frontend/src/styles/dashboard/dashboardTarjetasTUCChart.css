@@ -1,0 +1,517 @@
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+========================================================= */
+
+.dashboard-tuc-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1px solid #E7ECF3;
+    border-radius: 22px;
+    padding: 28px;
+    margin-top: 28px;
+    box-shadow:
+        0 4px 8px rgba(15, 23, 42, 0.02),
+        0 14px 35px rgba(15, 23, 42, 0.045);
+}
+
+/* =========================================================
+   ENCABEZADO
+========================================================= */
+
+.dashboard-tuc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 25px;
+}
+
+.dashboard-tuc-eyebrow {
+    display: block;
+    color: #2563EB;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    margin-bottom: 11px;
+}
+
+.dashboard-tuc-header h2 {
+    color: #172033;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.6px;
+    margin: 0;
+}
+
+.dashboard-tuc-header p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 9px 0 0;
+}
+
+/* =========================================================
+   BOTÓN ACTUALIZAR
+========================================================= */
+
+.dashboard-tuc-refresh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    border: 1px solid #DBEAFE;
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border-radius: 11px;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.dashboard-tuc-refresh:hover {
+    background: #DBEAFE;
+    border-color: #BFDBFE;
+}
+
+.dashboard-tuc-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.dashboard-tuc-refresh span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.tuc-spin {
+    display: inline-block;
+    animation: tuc-rotate 1s linear infinite;
+}
+
+@keyframes tuc-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================================================
+   TOTAL GENERAL
+========================================================= */
+
+.dashboard-tuc-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFF 100%);
+    border: 1px solid #DBEAFE;
+    border-radius: 16px;
+    padding: 17px 20px;
+    margin-bottom: 22px;
+}
+
+.dashboard-tuc-total span {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.dashboard-tuc-total strong {
+    color: #1D4ED8;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+/* =========================================================
+   DISTRIBUCIÓN DE GRÁFICAS
+========================================================= */
+
+.dashboard-tuc-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.5fr);
+    gap: 18px;
+}
+
+.dashboard-tuc-panel {
+    min-width: 0;
+    background: #F8FAFC;
+    border: 1px solid #E7ECF3;
+    border-radius: 17px;
+    padding: 20px;
+}
+
+.dashboard-tuc-panel-header {
+    margin-bottom: 12px;
+}
+
+.dashboard-tuc-panel-header h3 {
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 750;
+    margin: 0;
+}
+
+.dashboard-tuc-panel-header p {
+    color: #94A3B8;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 5px 0 0;
+}
+
+/* =========================================================
+   GRÁFICA DE DONA
+========================================================= */
+
+.dashboard-tuc-donut {
+    width: 100%;
+    height: 225px;
+    position: relative;
+}
+
+.dashboard-tuc-donut-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+}
+
+.dashboard-tuc-donut-center strong {
+    color: #172033;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.dashboard-tuc-donut-center span {
+    color: #94A3B8;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.dashboard-tuc-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 8px 5px;
+}
+
+.dashboard-tuc-legend-item,
+.dashboard-tuc-legend-label {
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-tuc-legend-item {
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.dashboard-tuc-legend-label {
+    gap: 9px;
+    color: #64748B;
+    font-size: 11px;
+}
+
+.dashboard-tuc-legend-item strong {
+    color: #1E293B;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.dashboard-tuc-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+/* =========================================================
+   GRÁFICA DE BARRAS
+========================================================= */
+
+.dashboard-tuc-bars {
+    width: 100%;
+    height: 315px;
+}
+
+.dashboard-tuc-bars .recharts-bar-rectangle {
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.dashboard-tuc-bars .recharts-bar-rectangle:hover {
+    opacity: 0.75;
+}
+
+/* =========================================================
+   MENSAJES
+========================================================= */
+
+.dashboard-tuc-message,
+.dashboard-tuc-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+    color: #94A3B8;
+    font-size: 13px;
+    text-align: center;
+}
+
+.dashboard-tuc-error {
+    background: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #B91C1C;
+    border-radius: 10px;
+    padding: 13px 15px;
+    font-size: 12px;
+}
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.dashboard-tuc-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.52);
+    backdrop-filter: blur(3px);
+}
+
+.dashboard-tuc-modal {
+    position: relative;
+    z-index: 10001;
+    width: min(950px, 100%);
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+    border: 1px solid #E7ECF3;
+    border-radius: 19px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.2);
+    overflow: hidden;
+    animation: tuc-modal-in 0.2s ease;
+}
+
+@keyframes tuc-modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.99);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.dashboard-tuc-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 23px 25px 18px;
+    border-bottom: 1px solid #EEF2F7;
+}
+
+.dashboard-tuc-modal-header h3 {
+    color: #172033;
+    font-size: 19px;
+    font-weight: 750;
+    margin: 0;
+}
+
+.dashboard-tuc-modal-header p {
+    color: #64748B;
+    font-size: 12px;
+    margin: 6px 0 0;
+}
+
+.dashboard-tuc-modal-close {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 9px;
+    background: #F1F5F9;
+    color: #64748B;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.dashboard-tuc-modal-close:hover {
+    background: #E2E8F0;
+    color: #1E293B;
+}
+
+/* =========================================================
+   TABLA DEL MODAL
+========================================================= */
+
+.dashboard-tuc-table-container {
+    width: 100%;
+    overflow: auto;
+    padding: 0 25px;
+}
+
+.dashboard-tuc-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.dashboard-tuc-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #F8FAFC;
+}
+
+.dashboard-tuc-table th {
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    text-align: left;
+    padding: 13px 12px;
+    border-bottom: 1px solid #E8EDF4;
+}
+
+.dashboard-tuc-table td {
+    color: #475569;
+    font-size: 12px;
+    padding: 13px 12px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.dashboard-tuc-table tbody tr:hover {
+    background: #F8FAFC;
+}
+
+.dashboard-tuc-table td strong {
+    color: #1D4ED8;
+    font-weight: 750;
+}
+
+.dashboard-tuc-no-data {
+    text-align: center !important;
+    padding: 35px 15px !important;
+    color: #94A3B8 !important;
+}
+
+.dashboard-tuc-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 25px;
+    border-top: 1px solid #EEF2F7;
+}
+
+.dashboard-tuc-modal-footer button {
+    border: none;
+    border-radius: 9px;
+    padding: 10px 20px;
+    background: #2563EB;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.dashboard-tuc-modal-footer button:hover {
+    background: #1D4ED8;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+    .dashboard-tuc-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .dashboard-tuc-card {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .dashboard-tuc-header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .dashboard-tuc-header h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-tuc-header p {
+        font-size: 12px;
+    }
+
+    .dashboard-tuc-refresh {
+        align-self: flex-start;
+    }
+
+    .dashboard-tuc-total {
+        padding: 15px;
+    }
+
+    .dashboard-tuc-total span {
+        font-size: 11px;
+    }
+
+    .dashboard-tuc-total strong {
+        font-size: 23px;
+    }
+
+    .dashboard-tuc-panel {
+        padding: 15px;
+    }
+
+    .dashboard-tuc-donut {
+        height: 210px;
+    }
+
+    .dashboard-tuc-bars {
+        height: 290px;
+    }
+
+    .dashboard-tuc-modal-overlay {
+        padding: 10px;
+    }
+
+    .dashboard-tuc-modal {
+        max-height: 90vh;
+    }
+
+    .dashboard-tuc-modal-header {
+        padding: 18px;
+    }
+
+    .dashboard-tuc-table-container {
+        padding: 0 12px;
+    }
+
+    .dashboard-tuc-modal-footer {
+        padding: 13px 18px;
+    }
+}

@@ -1,0 +1,440 @@
+.lista-padrones {
+    width: 100%;
+}
+
+.lista-padrones__encabezado {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.lista-padrones__sobretitulo {
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.lista-padrones__encabezado h2 {
+    margin: 8px 0;
+    color: #172554;
+    font-size: 22px;
+}
+
+.lista-padrones__encabezado p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.lista-padrones__crear {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 9px;
+    background: #1d4ed8;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lista-padrones__crear:hover {
+    background: #1e40af;
+}
+
+.lista-padrones__crear span {
+    font-size: 18px;
+}
+
+.lista-padrones__resumen {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.lista-padrones__resumen>div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.lista-padrones__resumen span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.lista-padrones__resumen strong {
+    color: #172554;
+    font-size: 23px;
+}
+
+.lista-padrones__filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.lista-padrones__busqueda {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 9px;
+    min-width: 180px;
+    padding: 0 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.lista-padrones__busqueda>span {
+    color: #94a3b8;
+    font-size: 22px;
+}
+
+.lista-padrones__busqueda input {
+    width: 100%;
+    height: 40px;
+    border: 0;
+    outline: 0;
+    color: #334155;
+    font-size: 12px;
+}
+
+.lista-padrones__filtros select {
+    min-width: 155px;
+    padding: 0 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #fff;
+    color: #475569;
+    font-size: 12px;
+}
+
+.lista-padrones__recargar {
+    width: 41px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #fff;
+    color: #1d4ed8;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.lista-padrones__error {
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #f90202;
+    font-size: 12px;
+}
+
+.lista-padrones__tabla-contenedor {
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.lista-padrones__tabla {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.lista-padrones__tabla th {
+    padding: 14px 13px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.lista-padrones__tabla td {
+    padding: 14px 13px;
+    border-top: 1px solid #f1f5f9;
+    color: #475569;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+.lista-padrones__tabla tbody tr:hover {
+    background: #fafcff;
+}
+
+.lista-padrones__codigo {
+    display: block;
+    color: #1e3a8a;
+    font-size: 12px;
+}
+
+.lista-padrones__tabla td small {
+    display: block;
+    margin-top: 5px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.lista-padrones__empresa {
+    display: block;
+    max-width: 210px;
+    color: #334155;
+    font-weight: 650;
+    line-height: 1.5;
+}
+
+.lista-padrones__estado {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.lista-padrones__estado--activo {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.lista-padrones__estado--inactivo {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.lista-padrones__acciones {
+    display: flex;
+    gap: 6px;
+}
+
+.lista-padrones__acciones button {
+    padding: 7px 9px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    background: #fff;
+    color: #1d4ed8;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lista-padrones__acciones button:hover {
+    background: #eff6ff;
+}
+
+.lista-padrones__vacio {
+    padding: 35px !important;
+    color: #94a3b8 !important;
+    text-align: center;
+}
+
+.lista-padrones__pie {
+    padding-top: 12px;
+    color: #94a3b8;
+    font-size: 11px;
+    text-align: right;
+}
+
+@media (max-width: 650px) {
+    .lista-padrones__encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .lista-padrones__resumen {
+        gap: 7px;
+    }
+
+    .lista-padrones__resumen>div {
+        padding: 11px;
+    }
+
+    .lista-padrones__resumen span {
+        font-size: 10px;
+    }
+
+    .lista-padrones__resumen strong {
+        font-size: 19px;
+    }
+
+    .lista-padrones__filtros {
+        flex-wrap: wrap;
+    }
+
+    .lista-padrones__busqueda {
+        flex-basis: 100%;
+    }
+
+    .lista-padrones__filtros select {
+        flex: 1;
+        height: 40px;
+    }
+}
+
+/* =====================================================
+   DATATABLE - PADRONES TURÍSTICOS
+===================================================== */
+
+.lista-padrones__tabla-contenedor {
+    width: 100%;
+    min-width: 0;
+}
+
+.lista-padrones__codigo-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.lista-padrones__codigo {
+    color: #b91c1c;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.lista-padrones__codigo-contenedor small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.lista-padrones__empresa {
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.lista-padrones__estado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border: 1px solid;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.lista-padrones__estado--activo {
+    border-color: #86c9a6;
+    background: #eaf8f0;
+    color: #166534;
+}
+
+.lista-padrones__estado--inactivo {
+    border-color: #e5aaaa;
+    background: #fff0f0;
+    color: #b91c1c;
+}
+
+/* =====================================================
+   ACCIONES
+===================================================== */
+
+.lista-padrones__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 190px;
+}
+
+.lista-padrones__acciones button {
+    padding: 7px 10px;
+    border: 1px solid;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 12px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.lista-padrones__accion-ver {
+    border-color: #9fc5ed !important;
+    background: #eff6ff !important;
+    color: #1d4ed8;
+}
+
+.lista-padrones__accion-ver:hover {
+    background: #dbeafe !important;
+}
+
+.lista-padrones__accion-editar {
+    border-color: #e6c78d !important;
+    background: #fffbeb !important;
+    color: #92400e;
+}
+
+.lista-padrones__accion-editar:hover {
+    background: #fef3c7 !important;
+}
+
+.lista-padrones__accion-vehiculos {
+    border-color: #9acbb0 !important;
+    background: #effaf3 !important;
+    color: #166534;
+}
+
+.lista-padrones__accion-vehiculos:hover {
+    background: #dcfce7 !important;
+}
+
+.lista-padrones__acciones button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.lista-padrones__ruta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 130px;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.lista-padrones__ruta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.lista-padrones__ruta span:first-child {
+    color: #1d4ed8;
+}
+
+.lista-padrones__ruta-destino {
+    color: #15803d;
+}
+
+.lista-padrones-trabajadores__puntos {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 125px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.lista-padrones-trabajadores__puntos span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.lista-padrones-trabajadores__puntos svg {
+    color: #64748b;
+}

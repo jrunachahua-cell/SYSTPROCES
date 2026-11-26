@@ -1,0 +1,181 @@
+/*==================================================
+CONTENEDOR
+==================================================*/
+
+.usuario-search {
+
+    display: flex;
+
+    gap: 18px;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+
+    flex-wrap: wrap;
+
+}
+
+/*==================================================
+BUSCADOR
+==================================================*/
+
+.search-input {
+
+    flex: 1;
+
+    min-width: 320px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #FFF;
+
+    padding: 14px 18px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 20px rgba(15, 23, 42, .06);
+
+}
+
+.search-input svg {
+
+    color: #64748B;
+
+    font-size: 18px;
+
+}
+
+.search-input input {
+
+    flex: 1;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 15px;
+
+    background: transparent;
+
+}
+
+/*==================================================
+SELECT
+==================================================*/
+
+.usuario-search select {
+
+    height: 50px;
+
+    padding: 0 18px;
+
+    border-radius: 14px;
+
+    border: none;
+
+    background: #FFF;
+
+    box-shadow: 0 8px 20px rgba(15, 23, 42, .06);
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+}
+
+/*==================================================
+BOTONES
+==================================================*/
+
+.usuario-search button {
+
+    height: 50px;
+
+    padding: 0 22px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: .25s;
+
+}
+
+.btn-refresh {
+
+    background: #FFFFFF;
+
+    color: #1565C0;
+
+    box-shadow: 0 8px 20px rgba(15, 23, 42, .06);
+
+}
+
+.btn-refresh:hover {
+
+    transform: translateY(-2px);
+
+}
+
+.btn-new {
+
+    background: linear-gradient(135deg, #1565C0, #42A5F5);
+
+    color: white;
+
+}
+
+.btn-new:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 12px 25px rgba(21, 101, 192, .30);
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:900px) {
+
+    .usuario-search {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .search-input {
+
+        min-width: 100%;
+
+    }
+
+    .usuario-search select,
+
+    .usuario-search button {
+
+        width: 100%;
+
+    }
+
+}

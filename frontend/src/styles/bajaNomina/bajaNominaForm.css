@@ -1,0 +1,763 @@
+/* =========================================================
+   FORMULARIO BAJA DE NÓMINA
+========================================================= */
+
+.baja-nomina-form {
+
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================================
+   GRID PRINCIPAL
+========================================================= */
+
+.baja-nomina-form .form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(12, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+
+/* =========================================================
+   COLUMNAS
+========================================================= */
+
+.baja-nomina-form .col-6 {
+
+    grid-column:
+        span 6;
+
+}
+
+
+.baja-nomina-form .col-12 {
+
+    grid-column:
+        span 12;
+
+}
+
+
+/* =========================================================
+   FLOATING GROUP
+========================================================= */
+
+.baja-nomina-form .floating-group {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   INPUTS Y SELECTS
+========================================================= */
+
+.baja-nomina-form .floating-group input,
+.baja-nomina-form .floating-group select,
+.baja-nomina-form .floating-group textarea {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    min-height: 52px;
+
+    padding:
+        17px 42px 7px 46px;
+
+    border:
+        1px solid #d1d5db;
+
+    border-radius:
+        10px;
+
+    background:
+        #ffffff;
+
+    color:
+        #1f2937;
+
+    font-size:
+        14px;
+
+    font-family:
+        inherit;
+
+    outline:
+        none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.baja-nomina-form .floating-group input:focus,
+.baja-nomina-form .floating-group select:focus,
+.baja-nomina-form .floating-group textarea:focus {
+
+    border-color:
+        #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.10);
+
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.baja-nomina-form .floating-group label {
+
+    position: absolute;
+
+    left: 46px;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    padding:
+        0 5px;
+
+    background:
+        #ffffff;
+
+    color:
+        #414141;
+
+    font-size:
+        14px;
+
+    pointer-events:
+        none;
+
+    transition:
+        all 0.18s ease;
+
+}
+
+
+/* =========================================================
+   LABEL FLOTANTE
+========================================================= */
+
+.baja-nomina-form .floating-group input:focus~label,
+
+.baja-nomina-form .floating-group select:focus~label,
+
+.baja-nomina-form .floating-group textarea:focus~label,
+
+.baja-nomina-form .floating-group input:not(:placeholder-shown)~label,
+
+.baja-nomina-form .floating-group textarea:not(:placeholder-shown)~label {
+
+    top:
+        0;
+
+    transform:
+        translateY(-50%);
+
+    color:
+        #2563eb;
+
+    font-size:
+        12px;
+
+}
+
+
+/* =========================================================
+   ICONO PRINCIPAL
+========================================================= */
+
+.baja-nomina-form .field-icon {
+
+    position: absolute;
+
+    left: 17px;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    color:
+        #6b7280;
+
+    font-size:
+        15px;
+
+    z-index:
+        2;
+
+    pointer-events:
+        none;
+
+}
+
+
+/* =========================================================
+   ICONO BUSCAR EMPRESA
+========================================================= */
+
+.baja-nomina-form .empresa-search-icon {
+
+    position: absolute;
+
+    right: 17px;
+
+    top: 50%;
+
+    transform:
+        translateY(-50%);
+
+    color:
+        #6b7280;
+
+    font-size:
+        14px;
+
+    pointer-events:
+        none;
+
+}
+
+
+/* =========================================================
+   AUTOCOMPLETE EMPRESA
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencias {
+
+    position: absolute;
+
+    top:
+        calc(100% + 6px);
+
+    left: 0;
+
+    width: 100%;
+
+    max-height:
+        280px;
+
+    overflow-y:
+        auto;
+
+    background:
+        #ffffff;
+
+    border:
+        1px solid #e5e7eb;
+
+    border-radius:
+        10px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.12);
+
+    z-index:
+        1000;
+
+    padding:
+        6px;
+
+}
+
+
+/* =========================================================
+   SUGERENCIA
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    width:
+        100%;
+
+    padding:
+        10px;
+
+    border:
+        none;
+
+    background:
+        transparent;
+
+    border-radius:
+        8px;
+
+    cursor:
+        pointer;
+
+    text-align:
+        left;
+
+    transition:
+        background 0.15s ease;
+
+}
+
+
+/* =========================================================
+   HOVER SUGERENCIA
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia:hover {
+
+    background:
+        #f3f4f6;
+
+}
+
+
+/* =========================================================
+   ICONO SUGERENCIA
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia-icon {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    flex-shrink:
+        0;
+
+    width:
+        38px;
+
+    height:
+        38px;
+
+    margin-right:
+        11px;
+
+    border-radius:
+        8px;
+
+    background:
+        #eff6ff;
+
+    color:
+        #2563eb;
+
+}
+
+
+/* =========================================================
+   INFORMACIÓN SUGERENCIA
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia-info {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    min-width:
+        0;
+
+    gap:
+        2px;
+
+}
+
+
+/* =========================================================
+   RAZÓN SOCIAL
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia-info strong {
+
+    overflow:
+        hidden;
+
+    color:
+        #1f2937;
+
+    font-size:
+        13px;
+
+    font-weight:
+        600;
+
+    text-overflow:
+        ellipsis;
+
+    white-space:
+        nowrap;
+
+}
+
+
+/* =========================================================
+   NOMBRE COMERCIAL
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia-info small {
+
+    overflow:
+        hidden;
+
+    color:
+        #6b7280;
+
+    font-size:
+        12px;
+
+    text-overflow:
+        ellipsis;
+
+    white-space:
+        nowrap;
+
+}
+
+
+/* =========================================================
+   RUC
+========================================================= */
+
+.baja-nomina-form .empresa-sugerencia-info span {
+
+    color:
+        #9ca3af;
+
+    font-size:
+        11px;
+
+}
+
+
+/* =========================================================
+   SIN RESULTADOS
+========================================================= */
+
+.baja-nomina-form .empresa-sin-resultados {
+
+    padding:
+        14px;
+
+    color:
+        #6b7280;
+
+    font-size:
+        13px;
+
+    text-align:
+        center;
+
+}
+
+
+/* =========================================================
+   FECHA / DATEPICKER
+========================================================= */
+
+.baja-nomina-form .date-picker {
+
+    width:
+        100%;
+
+}
+
+
+/* =========================================================
+   INFORMACIÓN
+========================================================= */
+
+.baja-nomina-form-info {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    margin-top:
+        20px;
+
+    padding:
+        12px 14px;
+
+    border:
+        1px solid #dbeafe;
+
+    border-radius:
+        9px;
+
+    background:
+        #eff6ff;
+
+    color:
+        #374151;
+
+    font-size:
+        13px;
+
+}
+
+
+.baja-nomina-form-info-dot {
+
+    color:
+        #2563eb;
+
+    font-size:
+        10px;
+
+}
+
+
+.baja-nomina-form-info strong {
+
+    color:
+        #2563eb;
+
+}
+
+
+/* =========================================================
+   BOTONES
+========================================================= */
+
+.baja-nomina-form .form-buttons {
+
+    display:
+        flex;
+
+    justify-content:
+        flex-end;
+
+    gap:
+        10px;
+
+    margin-top:
+        25px;
+
+}
+
+
+/* =========================================================
+   BOTÓN CANCELAR
+========================================================= */
+
+.baja-nomina-form .btn-cancel {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    min-width:
+        110px;
+
+    height:
+        42px;
+
+    padding:
+        0 18px;
+
+    border:
+        1px solid #d1d5db;
+
+    border-radius:
+        8px;
+
+    background:
+        #ffffff;
+
+    color:
+        #374151;
+
+    font-size:
+        14px;
+
+    font-weight:
+        500;
+
+    cursor:
+        pointer;
+
+    transition:
+        all 0.2s ease;
+
+}
+
+
+.baja-nomina-form .btn-cancel:hover {
+
+    background:
+        #f9fafb;
+
+    border-color:
+        #9ca3af;
+
+}
+
+
+/* =========================================================
+   BOTÓN GUARDAR
+========================================================= */
+
+.baja-nomina-form .btn-save {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        8px;
+
+    min-width:
+        120px;
+
+    height:
+        42px;
+
+    padding:
+        0 18px;
+
+    border:
+        none;
+
+    border-radius:
+        8px;
+
+    background:
+        #2563eb;
+
+    color:
+        #ffffff;
+
+    font-size:
+        14px;
+
+    font-weight:
+        500;
+
+    cursor:
+        pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.1s ease;
+
+}
+
+
+.baja-nomina-form .btn-save:hover {
+
+    background:
+        #1d4ed8;
+
+}
+
+
+.baja-nomina-form .btn-save:active {
+
+    transform:
+        scale(0.98);
+
+}
+
+
+/* =========================================================
+   BOTONES DESHABILITADOS
+========================================================= */
+
+.baja-nomina-form button:disabled {
+
+    opacity:
+        0.6;
+
+    cursor:
+        not-allowed;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .baja-nomina-form .col-6 {
+
+        grid-column:
+            span 12;
+
+    }
+
+
+    .baja-nomina-form .form-grid {
+
+        gap:
+            16px;
+
+    }
+
+
+    .baja-nomina-form .form-buttons {
+
+        flex-direction:
+            column-reverse;
+
+    }
+
+
+    .baja-nomina-form .btn-cancel,
+    .baja-nomina-form .btn-save {
+
+        width:
+            100%;
+
+    }
+
+}

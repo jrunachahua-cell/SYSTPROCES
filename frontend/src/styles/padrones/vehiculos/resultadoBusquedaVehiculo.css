@@ -1,0 +1,592 @@
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+========================================================= */
+
+.resultado-vehiculo {
+    width: 100%;
+    margin-top: 24px;
+    padding: 25px;
+    border: 1px solid #d7dee8;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, .05);
+    color: #111827;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   CABECERA
+========================================================= */
+
+.resultado-vehiculo__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.resultado-vehiculo__eyebrow {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.resultado-vehiculo__titulo h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    color: #dc2626;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.resultado-vehiculo__titulo h3 svg {
+    font-size: 20px;
+}
+
+.resultado-vehiculo__header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   ESTADO
+========================================================= */
+
+.resultado-vehiculo__estado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 14px;
+    border: 1px solid;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.resultado-vehiculo__estado--ocupado {
+    border-color: #fcd34d;
+    background: #fffbeb;
+    color: #92400e;
+}
+
+.resultado-vehiculo__estado--disponible {
+    border-color: #86efac;
+    background: #f0fdf4;
+    color: #166534;
+}
+
+/* =========================================================
+   SECCIONES
+========================================================= */
+
+.resultado-vehiculo__seccion {
+    margin-top: 25px;
+}
+
+.resultado-vehiculo__seccion h4,
+.resultado-vehiculo__historial-header h4 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 7px;
+    color: #dc2626;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.resultado-vehiculo__subtitulo {
+    margin: 0 0 17px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   GRID DE DATOS
+========================================================= */
+
+.resultado-vehiculo__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.resultado-vehiculo__dato {
+    min-width: 0;
+    padding: 14px 15px;
+    border: 1px solid #dbe3ee;
+    border-radius: 10px;
+    background: #f8fafc;
+    box-sizing: border-box;
+}
+
+.resultado-vehiculo__dato span,
+.resultado-vehiculo__dato strong {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.resultado-vehiculo__dato span {
+    margin-bottom: 7px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.resultado-vehiculo__dato strong {
+    color: #111827;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   ACCIONES
+========================================================= */
+
+.resultado-vehiculo__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+    margin-top: 25px;
+    padding-top: 21px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.resultado-vehiculo__acciones button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 17px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
+}
+
+.resultado-vehiculo__btn-baja {
+    border-color: #fecaca !important;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.resultado-vehiculo__btn-baja:hover {
+    background: #fee2e2;
+}
+
+.resultado-vehiculo__btn-asignar {
+    border-color: #1769d2 !important;
+    background: #1769d2;
+    color: #ffffff;
+}
+
+.resultado-vehiculo__btn-asignar:hover {
+    background: #1258b3;
+}
+
+.resultado-vehiculo__btn-historial {
+    border-color: #cbd5e1 !important;
+    background: #ffffff;
+    color: #334155;
+}
+
+.resultado-vehiculo__btn-historial:hover {
+    background: #f1f5f9;
+}
+
+/* =========================================================
+   HISTORIAL
+========================================================= */
+
+.resultado-vehiculo__historial {
+    margin-top: 27px;
+    padding-top: 24px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.resultado-vehiculo__historial-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.resultado-vehiculo__historial-header h4 {
+    font-size: 19px;
+}
+
+.resultado-vehiculo__historial-header h4 svg {
+    font-size: 17px;
+}
+
+.resultado-vehiculo__contador {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    border: 1px solid #dbe3ee;
+    border-radius: 20px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   FILTROS DE FECHA
+========================================================= */
+
+.resultado-vehiculo__filtros {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr)) auto;
+    align-items: end;
+    gap: 17px;
+    margin-bottom: 21px;
+    padding: 19px;
+    border: 1px solid #dbe3ee;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.resultado-vehiculo__filtro {
+    min-width: 0;
+}
+
+.resultado-vehiculo__btn-limpiar {
+    min-height: 43px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.resultado-vehiculo__btn-limpiar:hover {
+    background: #e2e8f0;
+}
+
+.resultado-vehiculo__error-filtro {
+    margin: -8px 0 16px;
+    color: #b91c1c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   TABLA GLOBAL
+========================================================= */
+
+.resultado-vehiculo__tabla {
+    width: 100%;
+    min-width: 0;
+}
+
+.resultado-vehiculo__tabla .datatable-wrapper {
+    border: 1px solid #d7dee8;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.resultado-vehiculo__tabla .datatable {
+    min-width: 850px;
+}
+
+.resultado-vehiculo__tabla .datatable th {
+    background: #f1f5f9;
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 800;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.resultado-vehiculo__tabla .datatable td {
+    padding: 15px 17px;
+    color: #111827;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.resultado-vehiculo__tabla .datatable tbody tr:hover {
+    background: #f8fafc;
+}
+
+.resultado-vehiculo__tabla .datatable-container {
+    overflow-x: auto;
+}
+
+.resultado-vehiculo__fecha-tabla {
+    color: #111827;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.resultado-vehiculo__observacion-tabla {
+    display: block;
+    max-width: 350px;
+    color: #334155;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   ETIQUETAS DE MOVIMIENTO
+========================================================= */
+
+.resultado-vehiculo__tipo-movimiento {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 10px;
+    border: 1px solid;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.resultado-vehiculo__tipo-movimiento--asignacion {
+    border-color: #86efac;
+    background: #f0fdf4;
+    color: #166534;
+}
+
+.resultado-vehiculo__tipo-movimiento--baja {
+    border-color: #fecaca;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.resultado-vehiculo__tipo-movimiento--reasignacion {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.resultado-vehiculo__tipo-movimiento--otro {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+    color: #475569;
+}
+
+/* =========================================================
+   BOTÓN VER DETALLE
+========================================================= */
+
+.resultado-vehiculo__btn-detalle {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 11px;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #1769d2;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.resultado-vehiculo__btn-detalle:hover {
+    background: #dbeafe;
+}
+
+/* =========================================================
+   FILA EXPANDIDA
+========================================================= */
+
+.resultado-vehiculo__fila-detalle>td {
+    padding: 0 !important;
+    background: #f8fafc !important;
+}
+
+.resultado-vehiculo__detalle-movimiento {
+    padding: 22px;
+    border-top: 1px solid #dbe3ee;
+    border-bottom: 1px solid #dbe3ee;
+}
+
+.resultado-vehiculo__detalle-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    color: #dc2626;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.resultado-vehiculo__detalle-resumen {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 11px;
+    margin-bottom: 20px;
+}
+
+/* =========================================================
+   COMPARACIÓN DE DATOS
+========================================================= */
+
+.resultado-vehiculo__comparacion {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.resultado-vehiculo__snapshot {
+    min-width: 0;
+    padding: 17px;
+    border: 1px solid #dbe3ee;
+    border-radius: 11px;
+    background: #ffffff;
+}
+
+.resultado-vehiculo__snapshot h5 {
+    margin: 0 0 14px;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.resultado-vehiculo__snapshot--anterior h5 {
+    color: #64748b;
+}
+
+.resultado-vehiculo__snapshot--nuevo h5 {
+    color: #dc2626;
+}
+
+.resultado-vehiculo__snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.resultado-vehiculo__snapshot-vacio {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =========================================================
+   OBSERVACIÓN
+========================================================= */
+
+.resultado-vehiculo__observacion-detalle {
+    margin-top: 17px;
+    padding: 15px;
+    border: 1px solid #dbe3ee;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.resultado-vehiculo__observacion-detalle strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.resultado-vehiculo__observacion-detalle p {
+    margin: 0;
+    color: #111827;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .resultado-vehiculo__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resultado-vehiculo__filtros {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resultado-vehiculo__btn-limpiar {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .resultado-vehiculo {
+        padding: 17px;
+    }
+
+    .resultado-vehiculo__header {
+        flex-direction: column;
+    }
+
+    .resultado-vehiculo__historial-header {
+        flex-direction: column;
+    }
+
+    .resultado-vehiculo__comparacion {
+        grid-template-columns: 1fr;
+    }
+
+    .resultado-vehiculo__detalle-resumen {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .resultado-vehiculo__grid,
+    .resultado-vehiculo__filtros,
+    .resultado-vehiculo__detalle-resumen,
+    .resultado-vehiculo__snapshot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resultado-vehiculo__btn-limpiar {
+        width: 100%;
+    }
+
+    .resultado-vehiculo__acciones {
+        flex-direction: column;
+    }
+
+    .resultado-vehiculo__acciones button {
+        width: 100%;
+    }
+
+    .resultado-vehiculo__detalle-movimiento {
+        padding: 14px;
+    }
+
+}

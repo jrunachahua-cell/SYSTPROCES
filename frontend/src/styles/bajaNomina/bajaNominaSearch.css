@@ -1,0 +1,196 @@
+.baja-nomina-search {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 24px;
+
+}
+
+
+.baja-nomina-search-input {
+
+    position: relative;
+
+    flex: 1;
+
+}
+
+
+.baja-nomina-search-input svg {
+
+    position: absolute;
+
+    left: 14px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94A3B8;
+
+    font-size: 15px;
+
+}
+
+
+.baja-nomina-search-input input {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    height: 44px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 9px;
+
+    padding: 0 15px 0 40px;
+
+    outline: none;
+
+    color: #1E293B;
+
+    background: white;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+
+}
+
+
+.baja-nomina-search-input input:focus {
+
+    border-color: #1976D2;
+
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.10);
+
+}
+
+
+.baja-nomina-search-input input::placeholder {
+
+    color: #94A3B8;
+
+}
+
+
+.baja-nomina-btn-refresh {
+
+    width: 44px;
+
+    height: 44px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: #64748B;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: 0.2s;
+
+}
+
+
+.baja-nomina-btn-refresh:hover {
+
+    border-color: #1976D2;
+
+    color: #1976D2;
+
+    background: #F8FAFC;
+
+}
+
+
+@media (max-width: 600px) {
+
+    .baja-nomina-search {
+
+        width: 100%;
+
+    }
+
+
+    .baja-nomina-search-input {
+
+        min-width: 0;
+
+    }
+
+}
+
+/* ========================================================= */
+/* FILTRO POR AÑO */
+/* ========================================================= */
+
+.baja-nomina-search-year {
+
+    position: relative;
+
+}
+
+
+.baja-nomina-search-year select {
+
+    height: 44px;
+
+    min-width: 105px;
+
+    padding: 0 32px 0 13px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    background: white;
+
+    color: #334155;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+
+}
+
+
+.baja-nomina-search-year select:hover {
+
+    border-color: #94A3B8;
+
+}
+
+
+.baja-nomina-search-year select:focus {
+
+    border-color: #1976D2;
+
+    box-shadow:
+        0 0 0 3px rgba(25, 118, 210, 0.10);
+
+}

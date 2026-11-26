@@ -1,0 +1,707 @@
+.baja-nomina-modal-content {
+
+    padding: 2px 8px 2px 0;
+
+    /* Evita que el modal ocupe toda la pantalla */
+    max-height: 74vh;
+
+    /* El contenido tendrá su propio scroll */
+    overflow-y: auto;
+
+    /* Evita que el contenido se desborde horizontalmente */
+    overflow-x: hidden;
+
+}
+
+
+/* ========================================================= */
+/* SCROLL */
+/* ========================================================= */
+
+.baja-nomina-modal-content::-webkit-scrollbar {
+
+    width: 7px;
+
+}
+
+
+.baja-nomina-modal-content::-webkit-scrollbar-track {
+
+    background: #F1F5F9;
+
+    border-radius: 10px;
+
+}
+
+
+.baja-nomina-modal-content::-webkit-scrollbar-thumb {
+
+    background: #CBD5E1;
+
+    border-radius: 10px;
+
+}
+
+
+.baja-nomina-modal-content::-webkit-scrollbar-thumb:hover {
+
+    background: #94A3B8;
+
+}
+
+/* ========================================================= */
+/* DETALLE */
+/* ========================================================= */
+
+.baja-nomina-detalle {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 16px;
+
+}
+
+
+/* ========================================================= */
+/* ITEM */
+/* ========================================================= */
+
+.baja-nomina-detalle-item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    padding: 13px 14px;
+
+    background: #F8FAFC;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 8px;
+
+}
+
+
+.baja-nomina-detalle-item span {
+
+    color: #505050;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.35px;
+
+}
+
+
+.baja-nomina-detalle-item strong {
+
+    color: #334155;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+    word-break: break-word;
+
+}
+
+
+/* ========================================================= */
+/* ESTADO */
+/* ========================================================= */
+
+.baja-nomina-detalle-item strong.detalle-estado.proceso {
+
+    color: #c83a02;
+
+}
+
+
+.baja-nomina-detalle-item strong.detalle-estado.completado {
+
+    color: #029e29;
+
+}
+
+
+/* ========================================================= */
+/* PROCESAMIENTO */
+/* ========================================================= */
+
+.baja-nomina-procesamiento {
+
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+
+    margin-top: 2px;
+
+    padding: 18px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 10px;
+
+}
+
+
+/* ========================================================= */
+/* TÍTULO PROCESAMIENTO */
+/* ========================================================= */
+
+.baja-nomina-procesamiento-titulo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: #000000;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+.baja-nomina-procesamiento-titulo svg {
+
+    color: #F59E0B;
+
+    font-size: 15px;
+
+}
+
+
+/* ========================================================= */
+/* INFORMACIÓN */
+/* ========================================================= */
+
+.baja-nomina-procesamiento-info {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    padding: 10px 12px;
+
+    background: #F8FAFC;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 7px;
+
+    color: #006aff;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+}
+
+
+.baja-nomina-procesamiento-info svg {
+
+    flex-shrink: 0;
+
+    margin-top: 2px;
+
+    color: #ff0404;
+
+}
+
+
+/* ========================================================= */
+/* OBSERVADOS */
+/* ========================================================= */
+
+.baja-nomina-observados {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+}
+
+
+/* ========================================================= */
+/* OBSERVADO */
+/* ========================================================= */
+
+.baja-nomina-observado {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    padding: 12px 13px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #989797;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition:
+
+        background 0.2s,
+
+        border-color 0.2s,
+
+        box-shadow 0.2s;
+
+}
+
+
+.baja-nomina-observado:hover {
+
+    background: #F8FAFC;
+
+    border-color: #CBD5E1;
+
+}
+
+
+.baja-nomina-observado.seleccionado {
+
+    background: #F8FAFC;
+
+    border-color: #94A3B8;
+
+    box-shadow: 0 0 0 1px #CBD5E1;
+
+}
+
+
+/* ========================================================= */
+/* RADIO */
+/* ========================================================= */
+
+.baja-nomina-observado input[type="radio"] {
+
+    flex-shrink: 0;
+
+    width: 16px;
+
+    height: 16px;
+
+    margin-top: 2px;
+
+    cursor: pointer;
+
+    accent-color: #475569;
+
+}
+
+
+.baja-nomina-observado input[type="radio"]:disabled {
+
+    cursor: not-allowed;
+
+}
+
+
+/* ========================================================= */
+/* CONTENIDO OBSERVADO */
+/* ========================================================= */
+
+.baja-nomina-observado-contenido {
+
+    min-width: 0;
+
+    flex: 1;
+
+}
+
+
+/* ========================================================= */
+/* HEADER OBSERVADO */
+/* ========================================================= */
+
+.baja-nomina-observado-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+}
+
+
+.baja-nomina-observado-header strong {
+
+    color: #c50000;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.baja-nomina-observado-header span {
+
+    flex-shrink: 0;
+
+    padding: 3px 7px;
+
+    border-radius: 5px;
+
+    background: #e6e6e6;
+
+    color: #000000;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.2px;
+
+}
+
+
+/* ========================================================= */
+/* MENSAJE OBSERVADO */
+/* ========================================================= */
+
+.baja-nomina-observado-contenido p {
+
+    margin: 6px 0 0;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    word-break: break-word;
+
+}
+
+
+/* ========================================================= */
+/* CARGANDO / VACÍO */
+/* ========================================================= */
+
+.baja-nomina-observados-loading,
+
+.baja-nomina-observados-vacio {
+
+    padding: 16px;
+
+    border: 1px dashed #CBD5E1;
+
+    border-radius: 8px;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+    text-align: center;
+
+}
+
+
+/* ========================================================= */
+/* BOTÓN PROCESAR */
+/* ========================================================= */
+
+.baja-nomina-procesar {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    min-height: 40px;
+
+    padding: 9px 16px;
+
+    border: 1px solid #334155;
+
+    border-radius: 7px;
+
+    background: #334155;
+
+    color: #FFFFFF;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+
+        background 0.2s,
+
+        border-color 0.2s,
+
+        opacity 0.2s;
+
+}
+
+
+.baja-nomina-procesar:hover:not(:disabled) {
+
+    background: #0041ab;
+
+    border-color: #001d4b3c;
+
+}
+
+
+.baja-nomina-procesar:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+}
+
+
+.baja-nomina-procesar svg {
+
+    font-size: 14px;
+
+}
+
+
+/* ========================================================= */
+/* FOOTER DETALLE */
+/* ========================================================= */
+
+.baja-nomina-detalle-footer {
+
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    margin-top: 4px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid #F1F5F9;
+
+}
+
+
+.baja-nomina-detalle-cerrar {
+
+    min-width: 100px;
+
+    padding: 9px 16px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 7px;
+
+    background: #FFFFFF;
+
+    color: #475569;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+
+        background 0.2s,
+
+        border-color 0.2s;
+
+}
+
+
+.baja-nomina-detalle-cerrar:hover {
+
+    background: #F8FAFC;
+
+    border-color: #94A3B8;
+
+}
+
+
+.baja-nomina-detalle-cerrar:disabled {
+
+    opacity: 0.55;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ========================================================= */
+/* RESPONSIVE */
+/* ========================================================= */
+
+@media (max-width: 600px) {
+
+    .baja-nomina-detalle {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .baja-nomina-observado-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .baja-nomina-procesamiento {
+
+        padding: 14px;
+
+    }
+
+}
+
+/* =========================================================
+   COMPLETAR TRÁMITE
+========================================================= */
+
+.baja-nomina-completar {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 2px;
+    padding: 18px;
+    background: #FFFFFF;
+    border: 1px solid #BFDBFE;
+    border-radius: 10px;
+}
+
+.baja-nomina-completar-titulo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #bc0202;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.baja-nomina-completar-titulo svg {
+    font-size: 15px;
+}
+
+.baja-nomina-completar p {
+    margin: 0;
+    color: #000000;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.baja-nomina-completar label {
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.baja-nomina-completar input {
+    width: 100%;
+    min-height: 42px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #1E293B;
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.baja-nomina-completar input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.baja-nomina-completar input:disabled {
+    background: #F1F5F9;
+    cursor: not-allowed;
+}
+
+.baja-nomina-completar-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 9px 16px;
+    border: 1px solid #0041ab;
+    border-radius: 7px;
+    background: #0041ab;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+.baja-nomina-completar-btn:hover:not(:disabled) {
+    background: #1D4ED8;
+}
+
+.baja-nomina-completar-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.baja-nomina-error {
+    margin: 0;
+    color: #B91C1C;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .baja-nomina-completar {
+        padding: 14px;
+    }
+}

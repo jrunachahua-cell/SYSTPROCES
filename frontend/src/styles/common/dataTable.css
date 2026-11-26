@@ -1,0 +1,145 @@
+/* =========================================================
+   TABLA - CÓDIGO EMPRESA
+   ========================================================= */
+.datatable-wrapper {
+    width: 100%;
+    border: 1px solid #d7dee8;
+    border-radius: 16px;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, .05);
+}
+
+/*==================================================
+SCROLL
+==================================================*/
+
+.datatable-container {
+
+    overflow: auto;
+
+}
+
+/*==================================================
+TABLA
+==================================================*/
+
+.datatable {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 1100px;
+
+}
+
+/*==================================================
+HEADER
+==================================================*/
+
+.datatable thead {
+
+    background: #F8FAFC;
+
+}
+
+.datatable th {
+
+    padding: 18px 22px;
+
+    text-align: left;
+
+    color: #000000;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    border-bottom: 1px solid #3b90ff;
+
+    white-space: nowrap;
+
+}
+
+/*==================================================
+CABECERA
+==================================================*/
+
+.datatable-head {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.datatable-head svg {
+
+    color: #ff0000;
+
+    font-size: 12px;
+
+}
+
+/*==================================================
+FILAS
+==================================================*/
+
+.datatable td {
+
+    padding: 18px 22px;
+
+    color: #475569;
+
+    border-bottom: 1px solid #d2d2d2;
+
+    transition: .25s;
+
+}
+
+.datatable tbody tr {
+
+    transition: .25s;
+
+}
+
+.datatable tbody tr:hover {
+
+    background: #d2d2d2;
+
+}
+
+/*==================================================
+VACIO
+==================================================*/
+
+.datatable-empty {
+
+    padding: 50px;
+
+    text-align: center;
+
+    color: #94A3B8;
+
+}
+
+/*==================================================
+LOADING
+==================================================*/
+
+.datatable-loading {
+
+    background: #FFF;
+
+    border-radius: 22px;
+
+    padding: 60px;
+
+    text-align: center;
+
+    color: #64748B;
+
+}

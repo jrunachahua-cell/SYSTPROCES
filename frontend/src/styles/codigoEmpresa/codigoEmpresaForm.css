@@ -1,0 +1,713 @@
+/* =========================================================
+   FORMULARIO - CÓDIGO EMPRESA
+   ========================================================= */
+
+.codigo-empresa-form {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.codigo-empresa-form .form-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(12, 1fr);
+
+    gap: 17px;
+
+}
+
+
+/* =========================================================
+   COLUMNAS
+   ========================================================= */
+
+.codigo-empresa-form .col-3 {
+
+    grid-column: span 3;
+
+}
+
+
+.codigo-empresa-form .col-4 {
+
+    grid-column: span 4;
+
+}
+
+
+.codigo-empresa-form .col-5 {
+
+    grid-column: span 5;
+
+}
+
+
+.codigo-empresa-form .col-6 {
+
+    grid-column: span 6;
+
+}
+
+
+.codigo-empresa-form .col-7 {
+
+    grid-column: span 7;
+
+}
+
+
+.codigo-empresa-form .col-8 {
+
+    grid-column: span 8;
+
+}
+
+
+.codigo-empresa-form .col-12 {
+
+    grid-column: span 12;
+
+}
+
+
+/* =========================================================
+   FLOATING GROUP
+   ========================================================= */
+
+.codigo-empresa-form .floating-group {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   INPUT / SELECT
+   ========================================================= */
+
+.codigo-empresa-form .floating-group input,
+
+.codigo-empresa-form .floating-group select,
+
+.codigo-empresa-form .floating-group textarea {
+
+    width: 100%;
+
+    min-height: 58px;
+
+    padding: 18px 15px 7px 52px;
+
+    border: 1px solid #d7dee8;
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    color: #1f2937;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================================
+   SELECT
+   ========================================================= */
+
+.codigo-empresa-form .floating-group select {
+
+    appearance: none;
+
+    cursor: pointer;
+
+    padding-right: 42px;
+
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.codigo-empresa-form .floating-group textarea {
+
+    min-height: 105px;
+
+    resize: vertical;
+
+    padding-top: 22px;
+
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.codigo-empresa-form .floating-group input:focus,
+
+.codigo-empresa-form .floating-group select:focus,
+
+.codigo-empresa-form .floating-group textarea:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+
+        0 0 0 3px rgba(37, 99, 235, 0.08);
+
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.codigo-empresa-form .floating-group label {
+
+    position: absolute;
+
+    left: 52px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8b96a7;
+
+    font-size: 14px;
+
+    pointer-events: none;
+
+    background: transparent;
+
+    transition: all 0.18s ease;
+
+}
+
+
+/* =========================================================
+   LABEL FLOATING
+   ========================================================= */
+
+.codigo-empresa-form .floating-group input:focus~label,
+
+.codigo-empresa-form .floating-group select:focus~label,
+
+.codigo-empresa-form .floating-group textarea:focus~label,
+
+.codigo-empresa-form .floating-group input:not(:placeholder-shown)~label,
+
+.codigo-empresa-form .floating-group textarea:not(:placeholder-shown)~label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    color: #2563eb;
+
+    background: #ffffff;
+
+    padding: 0 4px;
+
+}
+
+
+/* =========================================================
+   SELECT LABEL
+   ========================================================= */
+
+.codigo-empresa-form .floating-group select~label {
+
+    top: 9px;
+
+    transform: none;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    background: #ffffff;
+
+    padding: 0 4px;
+
+}
+
+
+/* =========================================================
+   ICONOS
+   ========================================================= */
+
+.codigo-empresa-form .field-icon {
+
+    position: absolute;
+
+    left: 19px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8b96a7;
+
+    font-size: 16px;
+
+    pointer-events: none;
+
+    z-index: 2;
+
+}
+
+
+.codigo-empresa-form .floating-group input:focus~.field-icon {
+
+    color: #2563eb;
+
+}
+
+
+/* =========================================================
+   BOTÓN DROPDOWN
+   ========================================================= */
+
+.codigo-empresa-form .select-arrow {
+
+    position: absolute;
+
+    right: 17px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #94a3b8;
+
+    pointer-events: none;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+
+.codigo-empresa-form .form-buttons {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 24px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #eef2f7;
+
+}
+
+
+/* =========================================================
+   CANCELAR
+   ========================================================= */
+
+.codigo-empresa-form .btn-cancel {
+
+    height: 44px;
+
+    padding: 0 18px;
+
+    border: 1px solid #d7dee8;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #475569;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+}
+
+
+.codigo-empresa-form .btn-cancel:hover {
+
+    background: #f8fafc;
+
+    border-color: #cbd5e1;
+
+}
+
+
+/* =========================================================
+   GUARDAR
+   ========================================================= */
+
+.codigo-empresa-form .btn-save {
+
+    height: 44px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+}
+
+
+.codigo-empresa-form .btn-save:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+}
+
+
+.codigo-empresa-form .btn-save:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   CAMPOS DESHABILITADOS
+   ========================================================= */
+
+.codigo-empresa-form .floating-group input:disabled,
+
+.codigo-empresa-form .floating-group select:disabled,
+
+.codigo-empresa-form .floating-group textarea:disabled {
+
+    background: #f8fafc;
+
+    color: #94a3b8;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .codigo-empresa-form .col-3,
+
+    .codigo-empresa-form .col-4,
+
+    .codigo-empresa-form .col-5,
+
+    .codigo-empresa-form .col-6,
+
+    .codigo-empresa-form .col-7,
+
+    .codigo-empresa-form .col-8 {
+
+        grid-column: span 6;
+
+    }
+
+
+    .codigo-empresa-form .col-12 {
+
+        grid-column: span 12;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .codigo-empresa-form .col-3,
+
+    .codigo-empresa-form .col-4,
+
+    .codigo-empresa-form .col-5,
+
+    .codigo-empresa-form .col-6,
+
+    .codigo-empresa-form .col-7,
+
+    .codigo-empresa-form .col-8,
+
+    .codigo-empresa-form .col-12 {
+
+        grid-column: span 12;
+
+    }
+
+
+    .codigo-empresa-form .form-grid {
+
+        gap: 13px;
+
+    }
+
+
+    .codigo-empresa-form .form-buttons {
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+
+    }
+
+
+    .codigo-empresa-form .btn-cancel,
+
+    .codigo-empresa-form .btn-save {
+
+        width: 100%;
+
+    }
+
+}
+
+/* =====================================================
+   BUSCADOR DE EMPRESA
+===================================================== */
+
+.empresa-search-icon {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #7A8797;
+
+    font-size: 15px;
+
+    pointer-events: none;
+
+}
+
+
+/* =====================================================
+   CONTENEDOR DE SUGERENCIAS
+===================================================== */
+
+.empresa-sugerencias {
+
+    position: absolute;
+
+    top: calc(100% + 6px);
+
+    left: 0;
+
+    right: 0;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.10);
+
+    overflow: hidden;
+
+    z-index: 1000;
+
+    max-height: 280px;
+
+    overflow-y: auto;
+
+}
+
+
+/* =====================================================
+   SUGERENCIA
+===================================================== */
+
+.empresa-sugerencia {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 15px;
+
+    border: none;
+
+    background: #FFFFFF;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+        background 0.15s ease;
+
+}
+
+
+.empresa-sugerencia:hover {
+
+    background: #F3F6FA;
+
+}
+
+
+/* =====================================================
+   ICONO
+===================================================== */
+
+.empresa-sugerencia-icon {
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #EFF6FF;
+
+    color: #2563EB;
+
+    font-size: 15px;
+
+}
+
+
+/* =====================================================
+   INFORMACIÓN
+===================================================== */
+
+.empresa-sugerencia-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    min-width: 0;
+
+}
+
+
+.empresa-sugerencia-info strong {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #263445;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+}
+
+
+.empresa-sugerencia-info span {
+
+    font-size: 12px;
+
+    color: #7A8797;
+
+}
+
+
+/* =====================================================
+   SIN RESULTADOS
+===================================================== */
+
+.empresa-sin-resultados {
+
+    padding: 18px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #7A8797;
+
+}
+
+
+/* =====================================================
+   ASEGURAR QUE EL CONTENEDOR PERMITA EL DROPDOWN
+===================================================== */
+
+.codigo-empresa-form .floating-group {
+
+    position: relative;
+
+}

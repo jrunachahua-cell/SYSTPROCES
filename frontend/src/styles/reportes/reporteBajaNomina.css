@@ -1,0 +1,474 @@
+/* =====================================================
+   TARJETA DEL REPORTE
+===================================================== */
+
+.reporte-baja-nomina,
+.reporte-baja-nomina * {
+    box-sizing: border-box;
+}
+
+.reporte-baja-nomina {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    color: #263b5b;
+    background: #ffffff;
+    border: 1px solid #dce4ee;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.reporte-baja-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+    padding: 24px 30px;
+    border-bottom: 1px solid #dce4ee;
+}
+
+.reporte-baja-header__title {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+
+.reporte-baja-header h2 {
+    margin: 0;
+    color: #172b4d;
+    font-size: 23px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.reporte-baja-header p {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.reporte-baja-total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 100px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.reporte-baja-total strong {
+    color: #1e40af;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.reporte-baja-total span {
+    margin-top: 3px;
+    color: #64748b;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =====================================================
+   CUERPO INTERNO DE LA TARJETA
+===================================================== */
+
+.reporte-baja-nomina__body {
+    width: 100%;
+    min-width: 0;
+    padding: 24px 30px;
+}
+
+/* =====================================================
+   FILTROS
+===================================================== */
+
+.reporte-baja-filtros {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-areas:
+        "desde hasta estado estado estado"
+        "empresa empresa empresa usuario usuario";
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+}
+
+.reporte-baja-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.reporte-baja-campo--desde {
+    grid-area: desde;
+}
+
+.reporte-baja-campo--hasta {
+    grid-area: hasta;
+}
+
+.reporte-baja-campo--estado {
+    grid-area: estado;
+}
+
+.reporte-baja-campo--empresa {
+    grid-area: empresa;
+}
+
+.reporte-baja-campo--usuario {
+    grid-area: usuario;
+}
+
+.reporte-baja-campo label {
+    color: #263b5b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reporte-baja-campo input,
+.reporte-baja-campo select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: 52px;
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #263b5b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.reporte-baja-campo input:focus,
+.reporte-baja-campo select:focus {
+    border-color: #2453e6;
+    box-shadow: 0 0 0 3px rgb(36 83 230 / 10%);
+}
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.reporte-baja-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    margin-top: 24px;
+}
+
+.reporte-baja-toolbar-principal,
+.reporte-baja-toolbar-exportar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-width: 0;
+}
+
+.reporte-baja-toolbar-exportar {
+    margin-left: auto;
+}
+
+.reporte-baja-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    max-width: 100%;
+    padding: 0 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #263b5b;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.reporte-baja-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.reporte-baja-btn.primary {
+    border-color: #2453e6;
+    background: #2453e6;
+    color: #ffffff;
+}
+
+.reporte-baja-btn.primary:hover:not(:disabled) {
+    background: #1d43c0;
+}
+
+.reporte-baja-btn.secondary:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.reporte-baja-btn.excel {
+    border-color: #b7e4c7;
+    color: #167344;
+}
+
+.reporte-baja-btn.excel:hover:not(:disabled) {
+    background: #f0fdf4;
+}
+
+.reporte-baja-btn.pdf {
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+.reporte-baja-btn.pdf:hover:not(:disabled) {
+    background: #fef2f2;
+}
+
+/* =====================================================
+   MENSAJES
+===================================================== */
+
+.reporte-baja-mensaje {
+    margin-top: 18px;
+    padding: 12px 15px;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.reporte-baja-mensaje.error {
+    border-color: #fecaca;
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+/* =====================================================
+   TABLA: SCROLL INTERNO
+===================================================== */
+
+.reporte-baja-tabla {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: auto;
+    border-top: 1px solid #dce4ee;
+    background: #ffffff;
+    scrollbar-width: thin;
+    scrollbar-color: #aab7c8 #f1f4f8;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Compatibilidad con posibles contenedores de DataTable */
+
+.reporte-baja-tabla .datatable-wrapper,
+.reporte-baja-tabla .datatable-container {
+    width: 100%;
+    max-width: 100%;
+    max-height: 490px;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #aab7c8 #f1f4f8;
+}
+
+.reporte-baja-tabla table {
+    width: 100%;
+    min-width: 1250px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+    color: #263b5b;
+    font-size: 13px;
+}
+
+.reporte-baja-tabla thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 15px 16px;
+    border-bottom: 1px solid #dce3ec;
+    background: #f1f5f9;
+    color: #405675;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+    box-shadow: 0 1px 0 #dce3ec;
+}
+
+.reporte-baja-tabla tbody td {
+    padding: 11px 12px;
+    border-bottom: 1px solid #edf0f5;
+    color: #334155;
+    font-size: 13px;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.reporte-baja-tabla tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.reporte-baja-tabla tbody tr:hover {
+    background: #eaf2ff;
+}
+
+/* =====================================================
+   ESTADOS
+===================================================== */
+
+.reporte-baja-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.reporte-baja-badge.ejecutado {
+    background: #e8f8ef;
+    color: #15803d;
+}
+
+.reporte-baja-badge.no-ejecutado {
+    background: #fff7e6;
+    color: #b45309;
+}
+
+/* =====================================================
+   ACCIONES DE TABLA
+===================================================== */
+
+.reporte-baja-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.reporte-baja-btn-view {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #d7dee8;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #2453e6;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.reporte-baja-btn-view:hover {
+    background: #e8f1ff;
+    border-color: #2453e6;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .reporte-baja-header,
+    .reporte-baja-nomina__body {
+        padding: 20px;
+    }
+
+    .reporte-baja-filtros {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "desde hasta"
+            "estado estado"
+            "empresa empresa"
+            "usuario usuario";
+        gap: 18px;
+    }
+
+    .reporte-baja-toolbar-exportar {
+        margin-left: 0;
+    }
+}
+
+/* =====================================================
+   MÓVIL
+===================================================== */
+
+@media (max-width: 520px) {
+
+    .reporte-baja-header,
+    .reporte-baja-nomina__body {
+        padding: 16px;
+    }
+
+    .reporte-baja-header h2 {
+        font-size: 19px;
+    }
+
+    .reporte-baja-filtros {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "desde"
+            "hasta"
+            "estado"
+            "empresa"
+            "usuario";
+        gap: 16px;
+    }
+
+    .reporte-baja-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .reporte-baja-toolbar-principal,
+    .reporte-baja-toolbar-exportar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 10px;
+    }
+
+    .reporte-baja-toolbar-exportar {
+        margin-left: 0;
+    }
+
+    .reporte-baja-btn {
+        width: 100%;
+        min-width: 0;
+        padding: 0 8px;
+        font-size: 12px;
+    }
+
+    .reporte-baja-tabla table {
+        min-width: 1250px;
+    }
+}

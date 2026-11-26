@@ -1,0 +1,80 @@
+/* =========================================================
+   LAYOUT GENERAL - SYSTPROCES
+========================================================= */
+
+.app-layout {
+  display: flex;
+
+  width: 100%;
+  height: 100vh;
+  min-height: 0;
+
+  overflow: hidden;
+
+  background: #eef3f8;
+}
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+========================================================= */
+
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1 1 0;
+
+  width: 0;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+
+  overflow: hidden;
+
+  /*
+       No agregar transition: all.
+       El sidebar controla su propia animación.
+    */
+}
+
+/* =========================================================
+   CONTENIDO DEL MÓDULO
+========================================================= */
+
+.content {
+  flex: 1 1 auto;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+
+  box-sizing: border-box;
+
+  padding: 35px;
+
+  overflow: auto;
+
+  background: #eef3f8;
+
+  overscroll-behavior: contain;
+}
+
+/* =========================================================
+   PANTALLAS MEDIANAS
+========================================================= */
+
+@media (max-width: 992px) {
+  .content {
+    padding: 24px;
+  }
+}
+
+/* =========================================================
+   PANTALLAS PEQUEÑAS
+========================================================= */
+
+@media (max-width: 600px) {
+  .content {
+    padding: 16px;
+  }
+}

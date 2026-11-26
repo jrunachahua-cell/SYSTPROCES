@@ -1,0 +1,69 @@
+.reportes-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    padding: 16px;
+}
+
+.reportes-page__header,
+.reportes-page__section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.reportes-page__section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Evita que los hijos flexibles fuercen el ancho de la página. */
+.reportes-page__section>*,
+.reportes-page__header>* {
+    min-width: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    .reportes-page {
+        padding: 10px;
+        gap: 18px;
+    }
+}
+
+/* =====================================================
+   PÁGINA GENERAL DE REPORTES
+===================================================== */
+
+.reportes-page {
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    padding: 0 10px 20px 0;
+    scrollbar-width: thin;
+    scrollbar-color: #aab7c8 #f1f4f8;
+}
+
+/* Separación entre reportes actuales y futuros */
+
+.reportes-page__section {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+/* Evitar que los reportes excedan el ancho de la página */
+
+.reportes-page__section>* {
+    max-width: 100%;
+    box-sizing: border-box;
+}

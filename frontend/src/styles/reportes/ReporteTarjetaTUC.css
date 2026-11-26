@@ -1,0 +1,436 @@
+/* =====================================================
+   TARJETA DEL REPORTE
+===================================================== */
+
+.reporte-card,
+.reporte-tuc,
+.reporte-tuc * {
+    box-sizing: border-box;
+}
+
+.reporte-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    background: #ffffff;
+    border: 1px solid #dce4ee;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.reporte-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+    padding: 24px 30px;
+    border-bottom: 1px solid #dce4ee;
+}
+
+.reporte-card__title {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+    flex: 1 1 280px;
+}
+
+.reporte-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
+    border-radius: 13px;
+    background: #eff6ff;
+    color: #2453e6;
+    font-size: 23px;
+}
+
+.reporte-card__title>div {
+    min-width: 0;
+}
+
+.reporte-card__title h2 {
+    margin: 0;
+    color: #172b4d;
+    font-size: 23px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.reporte-card__title p {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.reporte-tuc__total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 90px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.reporte-tuc__total span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.reporte-tuc__total strong {
+    margin-top: 3px;
+    color: #1e40af;
+    font-size: 23px;
+}
+
+/* =====================================================
+   CUERPO Y FILTROS INDEPENDIENTES
+===================================================== */
+
+.reporte-card__body {
+    width: 100%;
+    min-width: 0;
+    padding: 24px 30px;
+}
+
+.reporte-tuc__filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    min-width: 0;
+}
+
+.reporte-tuc__field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.reporte-tuc__field label {
+    color: #263b5b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reporte-tuc__field select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: 52px;
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #263b5b;
+    font: inherit;
+    outline: none;
+}
+
+.reporte-tuc__field select:focus {
+    border-color: #2453e6;
+    box-shadow: 0 0 0 3px rgb(36 83 230 / 10%);
+}
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.reporte-tuc__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    margin-top: 24px;
+}
+
+.reporte-tuc__action-spacer {
+    flex: 1 1 auto;
+}
+
+.reporte-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    max-width: 100%;
+    padding: 0 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #263b5b;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.reporte-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.reporte-btn--primary {
+    border-color: #2453e6;
+    background: #2453e6;
+    color: #ffffff;
+}
+
+.reporte-btn--primary:hover:not(:disabled) {
+    background: #1d43c0;
+}
+
+.reporte-btn--secondary:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.reporte-btn--excel {
+    border-color: #b7e4c7;
+    color: #167344;
+}
+
+.reporte-btn--excel:hover:not(:disabled) {
+    background: #f0fdf4;
+}
+
+.reporte-btn--pdf {
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+.reporte-btn--pdf:hover:not(:disabled) {
+    background: #fef2f2;
+}
+
+.reporte-spin {
+    animation: reporte-girar 1s linear infinite;
+}
+
+@keyframes reporte-girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.reporte-error {
+    margin-top: 18px;
+    padding: 12px 15px;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #b91c1c;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================================
+   TABLA: EL DESPLAZAMIENTO QUEDA DENTRO DEL REPORTE
+===================================================== */
+
+.reporte-tuc__table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-top: 1px solid #dce4ee;
+    -webkit-overflow-scrolling: touch;
+}
+
+.reporte-tuc__table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    table-layout: auto;
+    color: #263b5b;
+    font-size: 13px;
+}
+
+.reporte-tuc__table th,
+.reporte-tuc__table td {
+    padding: 17px 18px;
+    border-bottom: 1px solid #dce4ee;
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.reporte-tuc__table th {
+    background: #f8fafc;
+    color: #405675;
+    font-weight: 700;
+}
+
+.reporte-tuc__table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.reporte-tuc__table td:nth-child(5) {
+    max-width: 280px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.reporte-tuc__empty {
+    padding: 32px 18px !important;
+    color: #64748b;
+    text-align: center !important;
+    white-space: normal !important;
+}
+
+.reporte-tuc__footer {
+    width: 100%;
+    padding: 17px 30px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .reporte-card__header,
+    .reporte-card__body {
+        padding: 20px;
+    }
+
+    .reporte-tuc__filters {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .reporte-tuc__action-spacer {
+        display: none;
+    }
+}
+
+/* =====================================================
+   MÓVIL
+===================================================== */
+
+@media (max-width: 520px) {
+
+    .reporte-card__header,
+    .reporte-card__body {
+        padding: 16px;
+    }
+
+    .reporte-card__title {
+        gap: 12px;
+    }
+
+    .reporte-card__icon {
+        flex-basis: 44px;
+        width: 44px;
+        height: 44px;
+        font-size: 19px;
+    }
+
+    .reporte-card__title h2 {
+        font-size: 19px;
+    }
+
+    .reporte-tuc__actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .reporte-btn {
+        width: 100%;
+        min-width: 0;
+        padding: 0 8px;
+        font-size: 12px;
+    }
+
+    .reporte-tuc__footer {
+        padding: 15px 16px;
+    }
+}
+
+/* =====================================================
+   TABLA DEL REPORTE TUC CON SCROLL INTERNO
+===================================================== */
+
+.reporte-tuc .reporte-tuc__table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow: auto;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    background: #ffffff;
+    scrollbar-width: thin;
+    scrollbar-color: #aab7c8 #f1f4f8;
+}
+
+/* La tabla ocupa todo el ancho disponible */
+
+.reporte-tuc .reporte-tuc__table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+/* Encabezado fijo mientras se desplazan las filas */
+
+.reporte-tuc .reporte-tuc__table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #f1f5f9;
+    color: #25364b;
+    white-space: nowrap;
+    box-shadow: 0 1px 0 #dce3ec;
+}
+
+/* Filas */
+
+.reporte-tuc .reporte-tuc__table tbody td {
+    padding: 11px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #edf0f5;
+    white-space: nowrap;
+}
+
+/* Alternancia de filas */
+
+.reporte-tuc .reporte-tuc__table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* Efecto al pasar el cursor */
+
+.reporte-tuc .reporte-tuc__table tbody tr:hover {
+    background: #eaf2ff;
+}
+
+/* Scroll horizontal y celdas en pantallas pequeñas */
+
+@media (max-width: 900px) {
+    .reporte-tuc .reporte-tuc__table {
+        min-width: 1050px;
+    }
+}

@@ -1,0 +1,414 @@
+/* ==========================================================
+   OVERLAY
+========================================================== */
+
+.view-detail-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 2000;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    background: rgba(15, 23, 42, .45);
+
+    backdrop-filter: blur(4px);
+
+}
+
+
+/* ==========================================================
+   MODAL
+========================================================== */
+
+.view-detail-modal {
+
+    width: 100%;
+
+    max-width: 950px;
+
+    max-height: 90vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: #FFFFFF;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 70px rgba(15, 23, 42, .20);
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.view-detail-header {
+
+    min-height: 92px;
+
+    padding: 20px 26px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #E2E8F0;
+
+}
+
+
+.view-detail-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.view-detail-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+    font-size: 21px;
+
+}
+
+
+.view-detail-title h2 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+
+.view-detail-title p {
+
+    margin: 5px 0 0;
+
+    color: #64748B;
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================================
+   CERRAR X
+========================================================== */
+
+.view-detail-close {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: transparent;
+
+    color: #64748B;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.view-detail-close:hover {
+
+    background: #F1F5F9;
+
+    color: #0F172A;
+
+}
+
+
+/* ==========================================================
+   BODY
+========================================================== */
+
+.view-detail-body {
+
+    padding: 25px 28px;
+
+    overflow-y: auto;
+
+}
+
+
+/* ==========================================================
+   SECCIÓN
+========================================================== */
+
+.view-detail-section {
+
+    margin-bottom: 25px;
+
+}
+
+
+.view-detail-section:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+.view-detail-section-title {
+
+    margin-bottom: 15px;
+
+}
+
+
+.view-detail-section-title h3 {
+
+    margin: 0;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #1769D2;
+
+    text-transform: uppercase;
+
+    letter-spacing: .4px;
+
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.view-detail-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(12, 1fr);
+
+    gap: 15px;
+
+}
+
+
+/* ==========================================================
+   CAMPO
+========================================================== */
+
+.view-detail-field {
+
+    grid-column: span 4;
+
+    min-height: 68px;
+
+    padding: 13px 15px;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 13px;
+
+    background: #F8FAFC;
+
+}
+
+
+.view-detail-field.full {
+
+    grid-column: span 12;
+
+}
+
+
+.view-detail-label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #64748B;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: .3px;
+
+}
+
+
+.view-detail-value {
+
+    color: #1E293B;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    word-break: break-word;
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.view-detail-footer {
+
+    padding: 16px 26px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    border-top: 1px solid #E2E8F0;
+
+}
+
+
+.view-detail-btn-close {
+
+    min-width: 120px;
+
+    height: 44px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.view-detail-btn-close:hover {
+
+    background: #1258B3;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 800px) {
+
+    .view-detail-overlay {
+
+        padding: 12px;
+
+    }
+
+
+    .view-detail-modal {
+
+        max-height: 95vh;
+
+        border-radius: 18px;
+
+    }
+
+
+    .view-detail-field {
+
+        grid-column: span 6;
+
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .view-detail-header {
+
+        padding: 16px;
+
+    }
+
+
+    .view-detail-body {
+
+        padding: 18px;
+
+    }
+
+
+    .view-detail-field {
+
+        grid-column: span 12;
+
+    }
+
+}

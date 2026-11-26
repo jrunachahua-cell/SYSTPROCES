@@ -1,0 +1,78 @@
+/*==================================================
+PÁGINA LOGIN
+==================================================*/
+
+.login-page {
+
+    width: 100vw;
+    height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 460px 1fr;
+
+    overflow: hidden;
+
+    background: #0F172A;
+
+}
+
+/*==================================================
+LADO IZQUIERDO
+==================================================*/
+
+.login-page .login-card {
+
+    margin: auto;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media (max-width:1100px) {
+
+    .login-page {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .login-card {
+
+        width: min(90%, 520px);
+
+        margin: 50px auto;
+
+    }
+
+}
+
+@media (max-width:768px) {
+
+    .login-card {
+
+        width: calc(100% - 40px);
+
+        padding: 35px 28px;
+
+        border-radius: 24px;
+
+    }
+
+}
+
+@media (max-width:480px) {
+
+    .login-card {
+
+        width: calc(100% - 24px);
+
+        padding: 25px 20px;
+
+        border-radius: 20px;
+
+    }
+
+}

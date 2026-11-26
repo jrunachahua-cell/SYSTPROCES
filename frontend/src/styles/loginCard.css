@@ -1,0 +1,198 @@
+/*==================================================
+LOGIN CARD
+==================================================*/
+.login-card {
+
+    width: 470px;
+    max-width: 90%;
+
+    padding: 55px 50px;
+
+    position: relative;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(145deg,
+            rgba(255, 255, 255, .12),
+            rgba(255, 255, 255, .05));
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255, 255, 255, .18);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, .45),
+        inset 0 1px 0 rgba(255, 255, 255, .15);
+
+    transition:
+        .45s ease;
+
+}
+
+/*==================================================
+BRILLO SUPERIOR
+==================================================*/
+
+.login-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -120px;
+    left: -120px;
+
+    width: 260px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .12);
+
+    filter: blur(60px);
+
+}
+
+/*==================================================
+BRILLO INFERIOR
+==================================================*/
+
+.login-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -60%;
+
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(120deg,
+
+            transparent,
+
+            rgba(255, 255, 255, .12),
+
+            transparent);
+
+    transform: skewX(-25deg);
+
+}
+
+/*==================================================
+Hover Premium
+==================================================*/
+.login-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+
+        0 35px 70px rgba(0, 0, 0, .55),
+
+        0 0 45px rgba(0, 153, 255, .18);
+
+}
+
+/*==================================================
+CONTENIDO
+==================================================*/
+
+.login-card>* {
+
+    position: relative;
+
+    z-index: 5;
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media (max-width:1100px) {
+
+    .login-card {
+
+        min-height: auto;
+
+    }
+
+}
+
+/*==================================================
+LOGO
+==================================================*/
+
+.login-logo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+}
+
+.login-logo img {
+
+    width: 110px;
+
+    margin-bottom: 15px;
+
+}
+
+.login-logo h1 {
+
+    color: white;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    margin-bottom: 6px;
+
+}
+
+.login-logo p {
+
+    color: white;
+
+    opacity: .85;
+
+    font-size: 15px;
+
+}
+
+/*==================================================
+LOGO
+==================================================*/
+@keyframes shine {
+
+    from {
+
+        left: -70%;
+
+    }
+
+    to {
+
+        left: 170%;
+
+    }
+
+}
+
+.login-card:hover::after {
+
+    animation: shine 1.6s;
+
+}

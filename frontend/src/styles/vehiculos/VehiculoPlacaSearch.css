@@ -1,0 +1,110 @@
+.vehiculo-placa-search {
+    width: 100%;
+}
+
+
+.vehiculo-placa-search-field {
+    width: 100%;
+}
+
+
+.vehiculo-placa-search-field label {
+    display: block;
+    margin-bottom: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.vehiculo-placa-search-row {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+
+.vehiculo-placa-search-row input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 10px 12px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    text-transform: uppercase;
+}
+
+
+.vehiculo-placa-search-row input:focus {
+    border-color: #2563eb;
+}
+
+
+.vehiculo-placa-search-row input:disabled {
+    background: #f3f4f6;
+    cursor: not-allowed;
+}
+
+
+.vehiculo-placa-search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 10px 16px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.vehiculo-placa-search-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+.vehiculo-placa-search-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 10px;
+    padding: 10px 12px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+}
+
+
+.vehiculo-placa-search-result-nueva {
+    border: 1px solid #86efac;
+    background: #f0fdf4;
+}
+
+
+.vehiculo-placa-search-result-baja {
+    border: 1px solid #fde68a;
+    background: #fffbeb;
+}
+
+
+.vehiculo-placa-search-result-activa {
+    border: 1px solid #fca5a5;
+    background: #fef2f2;
+}

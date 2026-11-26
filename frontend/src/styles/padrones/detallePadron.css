@@ -1,0 +1,692 @@
+/* =========================================================
+   PADRONES - DETALLE
+========================================================= */
+
+.detalle-padron {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ENCABEZADO */
+
+.detalle-padron__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 21px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius-lg);
+    background: var(--padron-surface);
+    box-shadow: var(--padron-shadow);
+}
+
+.detalle-padron__encabezado-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.detalle-padron__titulo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.detalle-padron__eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--padron-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.detalle-padron__titulo h2 {
+    margin: 0;
+    color: var(--padron-text);
+    font-size: 23px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.detalle-padron__titulo p {
+    margin: 7px 0 0;
+    color: var(--padron-text-secondary);
+    font-size: 13px;
+}
+
+.detalle-padron__estado {
+    margin-top: 20px;
+}
+
+.detalle-padron__estado-punto {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.detalle-padron__acciones {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.detalle-padron__acciones button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 0 12px;
+    border: 1px solid var(--padron-border);
+    border-radius: 8px;
+    background: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =====================================================
+   BOTONES DEL ENCABEZADO DEL DETALLE
+===================================================== */
+
+/* VOLVER: BLANCO CON TEXTO NEGRO */
+.detalle-padron__acciones .detalle-padron__btn-volver {
+    background: #ffffff !important;
+    color: #222222 !important;
+    border: 1px solid #d1d5db !important;
+}
+
+.detalle-padron__acciones .detalle-padron__btn-volver:hover {
+    background: #f1f5f9 !important;
+    color: #111827 !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* EDITAR: NARANJA */
+.detalle-padron__acciones .detalle-padron__btn-editar {
+    background: #f59e0b !important;
+    color: #ffffff !important;
+    border: 1px solid #f59e0b !important;
+}
+
+.detalle-padron__acciones .detalle-padron__btn-editar:hover {
+    background: #d97706 !important;
+    color: #ffffff !important;
+    border-color: #d97706 !important;
+}
+
+/* GESTIONAR VEHÍCULOS: VERDE */
+.detalle-padron__acciones .detalle-padron__btn-vehiculos {
+    background: #16a34a !important;
+    color: #ffffff !important;
+    border: 1px solid #16a34a !important;
+}
+
+.detalle-padron__acciones .detalle-padron__btn-vehiculos:hover:not(:disabled) {
+    background: #15803d !important;
+    color: #ffffff !important;
+    border-color: #15803d !important;
+}
+
+.detalle-padron__acciones .detalle-padron__btn-vehiculos:disabled {
+    background: #16a34a !important;
+    color: #ffffff !important;
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* INDICADORES */
+
+.detalle-padron__indicadores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.detalle-padron__indicador {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 91px;
+    padding: 17px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius);
+    background: #fff;
+    box-shadow: var(--padron-shadow);
+}
+
+.detalle-padron__indicador-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    background: var(--padron-primary-light);
+    color: var(--padron-primary);
+    font-size: 19px;
+}
+
+.detalle-padron__indicador>div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.detalle-padron__indicador span {
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.detalle-padron__indicador strong {
+    color: var(--padron-text);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* SECCIONES */
+
+.detalle-padron__seccion {
+    padding: 20px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius-lg);
+    background: #fff;
+    box-shadow: var(--padron-shadow);
+}
+
+.detalle-padron__seccion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.detalle-padron__seccion-header h3 {
+    margin: 0;
+    color: var(--padron-text);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.detalle-padron__seccion-header p {
+    margin: 6px 0 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.detalle-padron__contador {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: var(--padron-primary-light);
+    color: var(--padron-primary);
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* DATOS */
+
+.detalle-padron__datos-grid,
+.detalle-padron__vehiculo-datos,
+.detalle-padron__auditoria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.detalle-padron__dato {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+    padding: 12px 13px;
+    border: 1px solid #edf0f5;
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+.detalle-padron__dato>span {
+    color: var(--padron-text-secondary);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.detalle-padron__dato>strong {
+    color: var(--padron-text);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+/* VEHÍCULOS */
+
+.detalle-padron__vehiculos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.detalle-padron__vehiculo {
+    padding: 16px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius);
+    background: #fff;
+}
+
+.detalle-padron__vehiculo-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 14px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.detalle-padron__placa {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detalle-padron__placa span {
+    color: var(--padron-text-secondary);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.detalle-padron__placa strong {
+    color: var(--padron-primary);
+    font-size: 19px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.detalle-padron__vehiculo-estado {
+    background: var(--padron-success-light);
+    color: var(--padron-success);
+}
+
+.detalle-padron__observacion-vehiculo,
+.detalle-padron__observacion-padron {
+    margin-top: 13px;
+    padding: 13px;
+    border: 1px solid #e5edf8;
+    border-radius: 9px;
+    background: #f8fbff;
+}
+
+.detalle-padron__observacion-vehiculo span,
+.detalle-padron__observacion-padron span {
+    color: var(--padron-text-secondary);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.detalle-padron__observacion-vehiculo p,
+.detalle-padron__observacion-padron p {
+    margin: 7px 0 0;
+    color: var(--padron-text);
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* SIN VEHÍCULOS */
+
+.detalle-padron__sin-vehiculos {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 9px;
+    padding: 30px 15px;
+    border: 1px dashed var(--padron-border-strong);
+    border-radius: var(--padron-radius);
+    background: #fafbfd;
+    text-align: center;
+}
+
+.detalle-padron__sin-vehiculos-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--padron-primary-light);
+    color: var(--padron-primary);
+    font-size: 20px;
+}
+
+.detalle-padron__sin-vehiculos strong {
+    color: var(--padron-text);
+    font-size: 13px;
+}
+
+.detalle-padron__sin-vehiculos p {
+    max-width: 440px;
+    margin: 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.detalle-padron__sin-vehiculos button {
+    min-height: 36px;
+    margin-top: 6px;
+    padding: 0 14px;
+    border: 1px solid var(--padron-primary);
+    border-radius: 8px;
+    background: var(--padron-primary);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.detalle-padron__sin-vehiculos button:hover:not(:disabled) {
+    background: var(--padron-primary-dark);
+}
+
+/* ÁMBITO REGIONAL */
+
+.detalle-padron__region {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 17px;
+    border: 1px solid #bfdbfe;
+    border-radius: var(--padron-radius);
+    background: #f3f8ff;
+}
+
+.detalle-padron__region-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    background: #dbeafe;
+    color: var(--padron-primary);
+    font-size: 22px;
+}
+
+.detalle-padron__region-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detalle-padron__region-contenido>span {
+    color: var(--padron-primary);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.detalle-padron__region-contenido strong {
+    color: var(--padron-text);
+    font-size: 14px;
+}
+
+.detalle-padron__region-contenido p {
+    margin: 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* RUTAS INFORMATIVAS */
+
+.detalle-padron__rutas-info {
+    margin-top: 16px;
+    padding: 15px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius);
+}
+
+.detalle-padron__rutas-info-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.detalle-padron__rutas-info-header h4 {
+    margin: 0;
+    color: var(--padron-text);
+    font-size: 12px;
+}
+
+.detalle-padron__rutas-info-header>span {
+    color: var(--padron-text-secondary);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.detalle-padron__rutas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.detalle-padron__ruta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    padding: 11px;
+    border: 1px solid #e5edf8;
+    border-radius: 8px;
+    background: #fafcff;
+    color: var(--padron-text);
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.detalle-padron__ruta-icono {
+    flex: 0 0 auto;
+    color: var(--padron-primary);
+    font-size: 17px;
+}
+
+.detalle-padron__rutas-sin-seleccion {
+    padding: 13px;
+    border-radius: 8px;
+    background: #fafbfd;
+}
+
+.detalle-padron__rutas-sin-seleccion strong {
+    color: var(--padron-text);
+    font-size: 11px;
+}
+
+.detalle-padron__rutas-sin-seleccion p {
+    margin: 6px 0 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* ESTRUCTURAS DE RUTAS DE OTROS SERVICIOS */
+
+.detalle-padron__ruta-bloques,
+.detalle-padron__puntos-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.detalle-padron__ruta-bloque,
+.detalle-padron__punto {
+    padding: 14px;
+    border: 1px solid var(--padron-border);
+    border-radius: 10px;
+    background: #fafbfd;
+}
+
+.detalle-padron__ruta-bloque h4,
+.detalle-padron__punto h4 {
+    margin: 0 0 10px;
+    color: var(--padron-text);
+    font-size: 12px;
+}
+
+.detalle-padron__ruta-bloque p,
+.detalle-padron__punto p {
+    margin: 5px 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.detalle-padron__puntos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detalle-padron__punto-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #edf0f5;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.detalle-padron__punto-item strong {
+    color: var(--padron-text);
+    font-size: 11px;
+}
+
+.detalle-padron__punto-item span {
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+}
+
+/* AUDITORÍA */
+
+.detalle-padron__auditoria {
+    margin-top: 12px;
+}
+
+/* MENSAJES */
+
+.detalle-padron__mensaje {
+    padding: 25px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius);
+    background: #fff;
+    text-align: center;
+}
+
+.detalle-padron__mensaje strong {
+    color: var(--padron-text);
+    font-size: 14px;
+}
+
+.detalle-padron__mensaje p {
+    color: var(--padron-text-secondary);
+    font-size: 12px;
+}
+
+.detalle-padron__mensaje button {
+    min-height: 36px;
+    padding: 0 15px;
+    border: 1px solid var(--padron-primary);
+    border-radius: 8px;
+    background: var(--padron-primary);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .detalle-padron__header {
+        flex-direction: column;
+    }
+
+    .detalle-padron__acciones {
+        justify-content: flex-start;
+        width: 100%;
+    }
+
+    .detalle-padron__datos-grid,
+    .detalle-padron__vehiculo-datos,
+    .detalle-padron__auditoria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .detalle-padron {
+        gap: 14px;
+    }
+
+    .detalle-padron__header,
+    .detalle-padron__seccion {
+        padding: 15px;
+    }
+
+    .detalle-padron__titulo {
+        flex-direction: column;
+    }
+
+    .detalle-padron__estado {
+        margin-top: 0;
+    }
+
+    .detalle-padron__acciones {
+        flex-direction: column;
+    }
+
+    .detalle-padron__acciones button {
+        width: 100%;
+    }
+
+    .detalle-padron__indicadores {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .detalle-padron__indicador {
+        min-height: 72px;
+    }
+
+    .detalle-padron__datos-grid,
+    .detalle-padron__vehiculo-datos,
+    .detalle-padron__auditoria,
+    .detalle-padron__rutas {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-padron__vehiculo-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .detalle-padron__region {
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,317 @@
+/* ==========================================================
+   OVERLAY
+========================================================== */
+
+.empresa-carga-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, .45);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 1000;
+
+}
+
+
+/* ==========================================================
+   MODAL
+========================================================== */
+
+.empresa-carga-modal {
+
+    width: 620px;
+
+    max-width: calc(100% - 40px);
+
+    background: #FFFFFF;
+
+    border-radius: 20px;
+
+    padding: 28px;
+
+    box-shadow: 0 25px 70px rgba(15, 23, 42, .20);
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.empresa-carga-header {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+
+}
+
+
+.empresa-carga-header h2 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+
+.empresa-carga-header p {
+
+    margin: 6px 0 0;
+
+    color: #64748B;
+
+    font-size: 14px;
+
+}
+
+
+.empresa-carga-close {
+
+    width: 34px;
+
+    height: 34px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #F1F5F9;
+
+    color: #64748B;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+}
+
+
+/* ==========================================================
+   CARDS
+========================================================== */
+
+.empresa-carga-card {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    padding: 20px;
+
+    margin-bottom: 16px;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 16px;
+
+    background: #F8FAFC;
+
+}
+
+
+/* ==========================================================
+   ICONO
+========================================================== */
+
+.empresa-carga-icon {
+
+    width: 44px;
+
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F8EF;
+
+    color: #16A34A;
+
+    font-size: 19px;
+
+}
+
+
+/* ==========================================================
+   CONTENIDO
+========================================================== */
+
+.empresa-carga-content {
+
+    flex: 1;
+
+}
+
+
+.empresa-carga-content h3 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+}
+
+
+.empresa-carga-content p {
+
+    margin: 6px 0 14px;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ==========================================================
+   DESCARGAR
+========================================================== */
+
+.empresa-btn-descargar {
+
+    height: 40px;
+
+    padding: 0 16px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    background: #16A34A;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+/* ==========================================================
+   ARCHIVO
+========================================================== */
+
+.empresa-carga-content input[type="file"] {
+
+    width: 100%;
+
+    font-size: 13px;
+
+    color: #475569;
+
+}
+
+
+/* ==========================================================
+   BOTONES
+========================================================== */
+
+.empresa-carga-buttons {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 24px;
+
+}
+
+
+.empresa-carga-btn-cancelar {
+
+    height: 44px;
+
+    padding: 0 18px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #F1F5F9;
+
+    color: #475569;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+.empresa-carga-btn-importar {
+
+    height: 44px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    background: #16A34A;
+
+    color: #FFFFFF;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+.empresa-carga-btn-importar:hover,
+
+.empresa-btn-descargar:hover {
+
+    background: #15803D;
+
+}

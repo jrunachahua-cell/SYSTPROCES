@@ -1,0 +1,220 @@
+/* =========================================================
+   FILA - CÓDIGO EMPRESA
+   ========================================================= */
+
+
+/* =========================================================
+   CÓDIGO PRINCIPAL
+   ========================================================= */
+
+.codigo-empresa-codigo {
+
+    font-weight: 700;
+
+    color: #1d4ed8;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   CÓDIGO ANTERIOR
+   ========================================================= */
+
+.codigo-empresa-anterior {
+
+    color: #64748b;
+
+    font-size: 13px;
+
+}
+
+
+.codigo-empresa-sin-dato {
+
+    color: #9ca3af;
+
+}
+
+
+/* =========================================================
+   OBSERVACIÓN
+   ========================================================= */
+
+.codigo-empresa-observacion {
+
+    max-width: 220px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    color: #64748b;
+
+}
+
+
+/* =========================================================
+   ESTADO
+   ========================================================= */
+
+.codigo-empresa-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 72px;
+
+    padding: 5px 10px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.codigo-empresa-badge-success {
+
+    background: #ecfdf5;
+
+    color: #15803d;
+
+}
+
+
+.codigo-empresa-badge-danger {
+
+    background: #fef2f2;
+
+    color: #dc2626;
+
+}
+
+
+/* =========================================================
+   ACCIONES
+   ========================================================= */
+
+.codigo-empresa-table-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+}
+
+
+.codigo-empresa-table-btn {
+
+    width: 34px;
+
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: all 0.18s ease;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   VER
+   ========================================================= */
+
+.codigo-empresa-btn-view {
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+}
+
+
+.codigo-empresa-btn-view:hover {
+
+    background: #dbeafe;
+
+}
+
+
+/* =========================================================
+   EDITAR
+   ========================================================= */
+
+.codigo-empresa-btn-edit {
+
+    background: #fff7ed;
+
+    color: #ea580c;
+
+}
+
+
+.codigo-empresa-btn-edit:hover {
+
+    background: #ffedd5;
+
+}
+
+
+/* =========================================================
+   DESACTIVAR
+   ========================================================= */
+
+.codigo-empresa-btn-disable {
+
+    background: #fef2f2;
+
+    color: #dc2626;
+
+}
+
+
+.codigo-empresa-btn-disable:hover {
+
+    background: #fee2e2;
+
+}
+
+
+/* =========================================================
+   ACTIVAR
+   ========================================================= */
+
+.codigo-empresa-btn-enable {
+
+    background: #ecfdf5;
+
+    color: #16a34a;
+
+}
+
+
+.codigo-empresa-btn-enable:hover {
+
+    background: #dcfce7;
+
+}

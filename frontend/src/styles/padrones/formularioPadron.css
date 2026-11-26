@@ -1,0 +1,674 @@
+/* =========================================================
+   PADRONES - FORMULARIO
+========================================================= */
+
+.formulario-padron {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius-lg);
+    background: #fff;
+    box-shadow: var(--padron-shadow);
+}
+
+/* ENCABEZADO */
+
+.formulario-padron__encabezado {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid var(--padron-border);
+}
+
+.formulario-padron__sobretitulo {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--padron-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.formulario-padron__encabezado h2 {
+    margin: 0;
+    color: var(--padron-text);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.formulario-padron__encabezado p {
+    margin: 7px 0 0;
+    color: var(--padron-text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.formulario-padron__cerrar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--padron-border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--padron-text-secondary);
+    font-size: 22px;
+}
+
+.formulario-padron__cerrar:hover:not(:disabled) {
+    border-color: #fecaca;
+    background: var(--padron-danger-light);
+    color: var(--padron-danger);
+}
+
+/* FORMULARIO Y SECCIONES */
+
+.formulario-padron form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.formulario-padron__seccion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 17px;
+    border: 1px solid var(--padron-border);
+    border-radius: var(--padron-radius);
+    background: #fff;
+}
+
+.formulario-padron__seccion>h3 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #edf0f5;
+    color: var(--padron-text);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.formulario-padron__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* CAMPOS */
+
+.formulario-padron label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+    color: #475569;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.formulario-padron__label-text::after,
+.formulario-padron label:has(> input[required])>span:first-child:not(.formulario-padron__label-text)::after,
+.formulario-padron label:has(> select[required])>span:first-child:not(.formulario-padron__label-text)::after {
+    content: " *";
+    color: var(--padron-danger);
+}
+
+.formulario-padron input:not([type="checkbox"]),
+.formulario-padron select,
+.formulario-padron textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid var(--padron-border-strong);
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: var(--padron-text);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 400;
+    transition: border-color var(--padron-transition), box-shadow var(--padron-transition);
+}
+
+.formulario-padron input:not([type="checkbox"]),
+.formulario-padron select {
+    height: 43px;
+    padding: 0 12px;
+}
+
+.formulario-padron textarea {
+    min-height: 90px;
+    padding: 11px 12px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.formulario-padron input::placeholder,
+.formulario-padron textarea::placeholder {
+    color: #a0aaba;
+}
+
+.formulario-padron input:focus,
+.formulario-padron select:focus,
+.formulario-padron textarea:focus {
+    border-color: var(--padron-primary);
+    box-shadow: 0 0 0 3px rgba(23, 105, 210, 0.09);
+}
+
+.formulario-padron input:disabled,
+.formulario-padron select:disabled,
+.formulario-padron textarea:disabled {
+    background: #f1f5f9;
+    cursor: not-allowed;
+}
+
+/* AUTOCOMPLETE DE EMPRESA */
+
+.formulario-padron__empresa-contenedor {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.formulario-padron__empresa-input-contenedor {
+    position: relative;
+}
+
+.formulario-padron__empresa-input {
+    padding-right: 36px !important;
+}
+
+.formulario-padron__empresa-icono {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    color: var(--padron-muted);
+    font-size: 14px;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+.formulario-padron__empresa-sugerencias {
+    position: absolute;
+    z-index: 30;
+    top: calc(100% + 5px);
+    left: 0;
+    width: 100%;
+    max-height: 230px;
+    overflow-y: auto;
+    border: 1px solid var(--padron-border);
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.formulario-padron__empresa-sugerencia {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+    padding: 11px 13px;
+    border: none;
+    border-bottom: 1px solid #edf0f5;
+    background: #fff;
+    color: var(--padron-text);
+    text-align: left;
+}
+
+.formulario-padron__empresa-sugerencia:last-child {
+    border-bottom: none;
+}
+
+.formulario-padron__empresa-sugerencia:hover {
+    background: #f3f8ff;
+}
+
+.formulario-padron__empresa-sugerencia strong {
+    color: var(--padron-text);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.formulario-padron__empresa-sugerencia span {
+    color: var(--padron-text-secondary);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.formulario-padron__empresa-sin-resultados {
+    padding: 13px;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* ÁMBITO REGIONAL */
+
+.formulario-padron__region {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    background: #f3f8ff;
+}
+
+.formulario-padron__region-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #dbeafe;
+    color: var(--padron-primary);
+    font-size: 20px;
+}
+
+.formulario-padron__region>div:nth-child(2) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.formulario-padron__region>div:nth-child(2)>span {
+    color: var(--padron-primary);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.formulario-padron__region strong {
+    color: var(--padron-text);
+    font-size: 13px;
+}
+
+.formulario-padron__region p {
+    margin: 0;
+    color: var(--padron-text-secondary);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.formulario-padron__region-etiqueta {
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: var(--padron-primary);
+    font-size: 9px;
+    font-weight: 800;
+}
+
+/* RUTAS */
+
+.formulario-padron__titulo-rutas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.formulario-padron__titulo-rutas h3 {
+    margin: 0;
+    color: var(--padron-text);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.formulario-padron__titulo-rutas p {
+    margin: 6px 0 0;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.formulario-padron__titulo-rutas>span {
+    padding: 6px 9px;
+    border-radius: 20px;
+    background: var(--padron-primary-light);
+    color: var(--padron-primary);
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.formulario-padron__nota-rutas {
+    padding: 12px 14px;
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    background: #f3f8ff;
+}
+
+.formulario-padron__nota-rutas strong {
+    color: var(--padron-primary);
+    font-size: 11px;
+}
+
+.formulario-padron__nota-rutas p {
+    margin: 5px 0 0;
+    color: #475569;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.formulario-padron__rutas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.formulario-padron__ruta {
+    display: flex !important;
+    align-items: center;
+    flex-direction: row !important;
+    gap: 10px !important;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid var(--padron-border);
+    border-radius: 9px;
+    background: #fff;
+    color: var(--padron-text) !important;
+    cursor: pointer;
+    transition: border-color var(--padron-transition), background var(--padron-transition);
+}
+
+.formulario-padron__ruta:hover {
+    border-color: #93c5fd;
+    background: #f8fbff;
+}
+
+.formulario-padron__ruta--seleccionada {
+    border-color: var(--padron-primary);
+    background: #f0f6ff;
+}
+
+.formulario-padron__ruta input[type="checkbox"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.formulario-padron__ruta-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--padron-border-strong);
+    border-radius: 5px;
+    background: #fff;
+    color: #fff;
+    font-size: 11px;
+}
+
+.formulario-padron__ruta--seleccionada .formulario-padron__ruta-check {
+    border-color: var(--padron-primary);
+    background: var(--padron-primary);
+}
+
+.formulario-padron__ruta>span:last-child {
+    color: var(--padron-text);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.formulario-padron__cargando {
+    margin: 0;
+    padding: 15px;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: var(--padron-text-secondary);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* ESTRUCTURAS PARA OTROS SERVICIOS */
+
+.formulario-padron__ruta-bloques,
+.formulario-padron__puntos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-padron__ruta-bloque,
+.formulario-padron__punto {
+    padding: 14px;
+    border: 1px solid var(--padron-border);
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+/* OBSERVACIONES */
+
+.formulario-padron__seccion>label {
+    width: 100%;
+}
+
+/* ACCIONES */
+
+.formulario-padron__acciones {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 5px;
+}
+
+.formulario-padron__acciones button {
+    min-width: 125px;
+    min-height: 41px;
+    padding: 0 17px;
+    border: 1px solid var(--padron-border);
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.formulario-padron__cancelar {
+    background: #fff;
+    color: #475569;
+}
+
+.formulario-padron__cancelar:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.formulario-padron__guardar {
+    border-color: var(--padron-primary) !important;
+    background: var(--padron-primary);
+    color: #fff;
+    box-shadow: 0 3px 8px rgba(23, 105, 210, 0.15);
+}
+
+.formulario-padron__guardar:hover:not(:disabled) {
+    border-color: var(--padron-primary-dark) !important;
+    background: var(--padron-primary-dark);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .formulario-padron {
+        padding: 15px;
+    }
+
+    .formulario-padron__grid,
+    .formulario-padron__rutas {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-padron__region {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .formulario-padron__titulo-rutas {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .formulario-padron__seccion {
+        padding: 13px;
+    }
+
+    .formulario-padron__acciones {
+        flex-direction: column-reverse;
+    }
+
+    .formulario-padron__acciones button {
+        width: 100%;
+    }
+}
+
+/* =====================================================
+   TÍTULOS DE LAS SECCIONES DEL FORMULARIO
+===================================================== */
+
+.formulario-padron .formulario-padron__seccion>h3,
+.formulario-padron .formulario-padron__titulo-rutas h3 {
+    color: #c62828 !important;
+    text-transform: uppercase !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   SELECTOR / AUTOCOMPLETE DE DISTRITOS
+========================================================= */
+
+.formulario-padron__campo-distrito {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.formulario-padron__distrito-buscador {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 43px;
+    width: 100%;
+}
+
+.formulario-padron__distrito-buscador>svg {
+    position: absolute;
+    left: 13px;
+    z-index: 1;
+    color: #8793a5;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.formulario-padron__distrito-buscador input {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 38px 10px 36px;
+    border: 1px solid #dce2ea;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #263449;
+    font: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.formulario-padron__distrito-buscador input:focus {
+    border-color: #3978c5;
+    box-shadow: 0 0 0 3px rgba(57, 120, 197, 0.10);
+}
+
+.formulario-padron__distrito-buscador input::placeholder {
+    color: #9aa4b2;
+}
+
+.formulario-padron__distrito-buscador>button {
+    position: absolute;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    border: none;
+    border-radius: 5px;
+    background: transparent;
+    color: #8994a3;
+    cursor: pointer;
+}
+
+.formulario-padron__distrito-buscador>button:hover {
+    background: #f0f2f5;
+    color: #d34b4b;
+}
+
+.formulario-padron__distrito-resultados {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    max-height: 230px;
+    overflow-y: auto;
+    padding: 5px;
+    border: 1px solid #e0e5ec;
+    border-radius: 9px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(25, 40, 65, 0.13);
+}
+
+.formulario-padron__distrito-opcion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    width: 100%;
+    padding: 9px 11px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #344258;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.formulario-padron__distrito-opcion:hover,
+.formulario-padron__distrito-opcion--activo {
+    background: #edf4fc;
+}
+
+.formulario-padron__distrito-opcion strong {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.formulario-padron__distrito-opcion small {
+    color: #8490a0;
+    font-size: 11px;
+}
+
+.formulario-padron__distrito-vacio {
+    margin: 0;
+    padding: 13px 10px;
+    color: #8490a0;
+    font-size: 12px;
+    text-align: center;
+}

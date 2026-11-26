@@ -1,0 +1,370 @@
+/* ==========================================================
+   HEADER CÓDIGO EMPRESA
+========================================================== */
+
+.codigo-empresa-header {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* ==========================================================
+   TÍTULO
+========================================================== */
+
+.codigo-empresa-header-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+.codigo-empresa-title-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+    font-size: 22px;
+
+}
+
+
+/* ==========================================================
+   TÍTULO PRINCIPAL
+========================================================== */
+
+.codigo-empresa-header-title h1 {
+
+    margin: 0;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    color: #0F172A;
+
+}
+
+
+.codigo-empresa-header-title p {
+
+    margin: 6px 0 0;
+
+    color: #64748B;
+
+    font-size: 15px;
+
+}
+
+
+/* ==========================================================
+   PARTE DERECHA
+========================================================== */
+
+.codigo-empresa-header-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+/* ==========================================================
+   RESUMEN
+========================================================== */
+
+.codigo-empresa-resumen {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+/* ==========================================================
+   TARJETA ESTADÍSTICA
+========================================================== */
+
+.codigo-empresa-stat {
+
+    min-width: 125px;
+
+    height: 68px;
+
+    padding: 10px 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .07);
+
+}
+
+
+/* ==========================================================
+   ICONO ESTADÍSTICA
+========================================================== */
+
+.codigo-empresa-stat-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 16px;
+
+}
+
+
+/* ==========================================================
+   TOTAL
+========================================================== */
+
+.codigo-empresa-stat-icon.total {
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+}
+
+
+/* ==========================================================
+   ACTIVOS
+========================================================== */
+
+.codigo-empresa-stat-icon.activo {
+
+    background: #E8F8EF;
+
+    color: #16A34A;
+
+}
+
+
+/* ==========================================================
+   INACTIVOS
+========================================================== */
+
+.codigo-empresa-stat-icon.inactivo {
+
+    background: #FEECEC;
+
+    color: #DC2626;
+
+}
+
+
+/* ==========================================================
+   NÚMERO
+========================================================== */
+
+.codigo-empresa-stat strong {
+
+    display: block;
+
+    font-size: 20px;
+
+    line-height: 1;
+
+    color: #0F172A;
+
+}
+
+
+.codigo-empresa-stat strong.activo {
+
+    color: #16A34A;
+
+}
+
+
+.codigo-empresa-stat strong.inactivo {
+
+    color: #DC2626;
+
+}
+
+
+/* ==========================================================
+   TEXTO
+========================================================== */
+
+.codigo-empresa-stat span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+/* ==========================================================
+   BOTÓN NUEVO CÓDIGO
+========================================================== */
+
+.codigo-empresa-btn-nuevo {
+
+    height: 48px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+    box-shadow:
+        0 8px 20px rgba(23, 105, 210, .20);
+
+}
+
+
+.codigo-empresa-btn-nuevo:hover {
+
+    background: #1258B3;
+
+    transform: translateY(-1px);
+
+}
+
+
+.codigo-empresa-btn-nuevo:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1200px) {
+
+    .codigo-empresa-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .codigo-empresa-header-right {
+
+        width: 100%;
+
+        justify-content: space-between;
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .codigo-empresa-header-right {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .codigo-empresa-resumen {
+
+        width: 100%;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .codigo-empresa-stat {
+
+        flex: 1;
+
+    }
+
+
+    .codigo-empresa-btn-nuevo {
+
+        width: 100%;
+
+    }
+
+}

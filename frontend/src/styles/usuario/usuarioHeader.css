@@ -1,0 +1,197 @@
+/*==================================================
+HEADER
+==================================================*/
+
+.usuario-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 28px;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+}
+
+/*==================================================
+TEXTO
+==================================================*/
+
+.usuario-header h1 {
+
+    font-size: 34px;
+
+    color: #0F172A;
+
+    margin-bottom: 8px;
+
+}
+
+.usuario-header p {
+
+    color: #64748B;
+
+    font-size: 16px;
+
+}
+
+/*==================================================
+LADO DERECHO
+==================================================*/
+
+.usuario-header-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    flex-wrap: wrap;
+
+}
+
+/*==================================================
+RESUMEN
+==================================================*/
+
+.usuario-resumen {
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+.usuario-resumen div {
+
+    background: #FFF;
+
+    border-radius: 18px;
+
+    padding: 14px 22px;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+
+    text-align: center;
+
+    min-width: 95px;
+
+}
+
+.usuario-resumen strong {
+
+    display: block;
+
+    font-size: 24px;
+
+    color: #1565C0;
+
+}
+
+.usuario-resumen span {
+
+    color: #64748B;
+
+    font-size: 13px;
+
+}
+
+.activo {
+
+    color: #16A34A !important;
+
+}
+
+.inactivo {
+
+    color: #DC2626 !important;
+
+}
+
+/*==================================================
+BOTON
+==================================================*/
+
+.btn-nuevo {
+
+    height: 52px;
+
+    padding: 0 24px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #1565C0, #42A5F5);
+
+    color: #FFF;
+
+    font-weight: 600;
+
+    transition: .30s;
+
+}
+
+.btn-nuevo:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 15px 35px rgba(21, 101, 192, .25);
+
+}
+
+/*==================================================
+RESPONSIVE
+==================================================*/
+
+@media(max-width:900px) {
+
+    .usuario-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .usuario-header-right {
+
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .usuario-resumen {
+
+        width: 100%;
+
+        justify-content: space-between;
+
+    }
+
+    .btn-nuevo {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}

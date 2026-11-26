@@ -1,0 +1,2192 @@
+/* ==================================================
+   TARJETA PRINCIPAL
+================================================== */
+.empresas-chart-card {
+    margin-top: 28px;
+    padding: 28px;
+    min-width: 0;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #E7ECF3;
+    border-radius: 22px;
+    box-shadow:
+        0 4px 8px rgba(15, 23, 42, 0.02),
+        0 14px 35px rgba(15, 23, 42, 0.045);
+}
+
+/* ==================================================
+   CABECERA
+================================================== */
+.empresas-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 28px;
+    margin-bottom: 25px;
+}
+
+.empresas-chart-heading {
+    min-width: 0;
+}
+
+.empresas-chart-eyebrow,
+.empresas-modal-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 11px;
+    color: #2563EB;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.empresas-chart-eyebrow svg {
+    font-size: 14px;
+}
+
+.empresas-chart-heading h2 {
+    margin: 0 0 9px;
+    color: #0F172A;
+    font-size: 25px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.6px;
+
+}
+
+.empresas-chart-heading p {
+    max-width: 600px;
+    margin: 0;
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ==================================================
+   INDICADOR PRINCIPAL
+================================================== */
+.empresas-chart-total {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    min-width: 220px;
+    padding: 17px 19px;
+    background: linear-gradient(135deg,
+            #EFF6FF 0%,
+            #F8FAFF 100%);
+    border: 1px solid #DBEAFE;
+    border-radius: 16px;
+
+}
+
+.empresas-total-icon {
+    display: flex;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: #2563EB;
+    background: #DBEAFE;
+    border-radius: 13px;
+    font-size: 19px;
+
+}
+
+.empresas-total-content {
+    min-width: 0;
+}
+
+.empresas-total-content span,
+.empresas-total-content small {
+    display: block;
+    color: #64748B;
+    font-size: 11px;
+}
+
+.empresas-total-content strong {
+
+    display: block;
+
+    margin: 5px 0;
+
+    color: #1D4ED8;
+
+    font-size: 29px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+/* ==================================================
+
+   INDICADORES SECUNDARIOS
+
+================================================== */
+
+.empresas-chart-metrics {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+    margin-bottom: 25px;
+
+    padding: 18px 21px;
+
+    background: #FAFBFD;
+
+    border: 1px solid #EDF1F6;
+
+    border-radius: 15px;
+
+}
+
+.empresas-metric {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+}
+
+.empresas-metric-icon {
+
+    display: flex;
+
+    width: 37px;
+
+    height: 37px;
+
+    flex-shrink: 0;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #2563EB;
+
+    background: #DBEAFE;
+
+    border-radius: 11px;
+
+    font-size: 15px;
+
+}
+
+
+
+.empresas-metric-icon-green {
+
+    color: #0F766E;
+
+    background: #CCFBF1;
+
+}
+
+
+
+.empresas-metric-icon-purple {
+
+    color: #7C3AED;
+
+    background: #EDE9FE;
+
+}
+
+
+
+.empresas-metric>div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+
+.empresas-metric strong {
+
+    color: #0F172A;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+
+.empresas-metric>div>span {
+
+    color: #64748B;
+
+    font-size: 11px;
+
+}
+
+
+
+.empresas-metric-divider {
+
+    width: 1px;
+
+    height: 35px;
+
+    flex-shrink: 0;
+
+    background: #E2E8F0;
+
+}
+
+
+
+/* ==================================================
+
+   EXPLICACIÓN DE COLORES
+
+================================================== */
+
+
+
+.empresas-chart-guide {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+
+
+    margin: 0 0 14px;
+
+    padding: 12px 15px;
+
+
+
+    color: #475569;
+
+    background: #F8FAFC;
+
+    border: 1px solid #EDF1F6;
+
+    border-radius: 11px;
+
+
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+
+.empresas-guide-dot {
+
+    width: 8px;
+
+    height: 8px;
+
+    flex-shrink: 0;
+
+    margin-top: 4px;
+
+
+
+    background: #2563EB;
+
+    border-radius: 50%;
+
+}
+
+
+
+/* ==================================================
+
+   GRÁFICA HORIZONTAL Y DESPLAZAMIENTO
+
+================================================== */
+
+
+
+.empresas-chart-scroll {
+
+    width: 100%;
+
+    max-height: 620px;
+
+    overflow: auto;
+
+    overscroll-behavior: contain;
+
+
+
+    border: 1px solid #EDF1F6;
+
+    border-radius: 14px;
+
+
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #CBD5E1 transparent;
+
+}
+
+
+
+.empresas-chart-scroll::-webkit-scrollbar {
+
+    width: 7px;
+
+    height: 7px;
+
+}
+
+
+
+.empresas-chart-scroll::-webkit-scrollbar-thumb {
+
+    background: #CBD5E1;
+
+    border-radius: 10px;
+
+}
+
+
+
+.empresas-chart-scroll::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+
+
+.empresas-chart-container {
+
+    width: 100%;
+
+    min-width: 530px;
+
+    padding: 5px 5px 5px 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+.empresas-chart-container .recharts-wrapper {
+
+    outline: none;
+
+}
+
+
+
+.empresas-chart-container .recharts-bar-rectangle {
+
+    transition:
+
+        opacity 0.2s ease,
+
+        filter 0.2s ease;
+
+}
+
+
+
+.empresas-chart-container .recharts-bar-rectangle:hover {
+
+    opacity: 0.83;
+
+    filter: saturate(1.15);
+
+}
+
+
+
+.empresas-chart-container .recharts-cartesian-axis-tick {
+
+    outline: none;
+
+}
+
+
+
+/* ==================================================
+
+   TOOLTIP
+
+================================================== */
+
+
+
+.empresas-chart-tooltip {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+
+
+    min-width: 215px;
+
+    padding: 15px 17px;
+
+
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 14px;
+
+
+
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+
+}
+
+
+
+.empresas-tooltip-location {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+}
+
+
+
+.empresas-tooltip-dot {
+
+    width: 10px;
+
+    height: 10px;
+
+    flex-shrink: 0;
+
+    margin-top: 4px;
+
+    border-radius: 4px;
+
+}
+
+
+
+.empresas-tooltip-location>div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+
+
+.empresas-tooltip-location strong {
+
+    color: #0F172A;
+
+    font-size: 14px;
+
+}
+
+
+
+.empresas-tooltip-departamento {
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+
+.empresas-tooltip-total {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #EDF1F6;
+
+}
+
+
+
+.empresas-tooltip-total span {
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+
+.empresas-tooltip-total strong {
+
+    color: #1D4ED8;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+
+.empresas-chart-tooltip small {
+
+    color: #94A3B8;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* ==================================================
+
+   ESTADOS: CARGA, VACÍO Y ERROR
+
+================================================== */
+
+
+
+.empresas-chart-state {
+
+    display: flex;
+
+    min-height: 260px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+
+
+    padding: 24px;
+
+    text-align: center;
+
+}
+
+
+
+.empresas-chart-state p {
+
+    margin: 0;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+
+.empresas-chart-state .empresas-chart-empty-title {
+
+    color: #0F172A;
+
+    font-size: 16px;
+
+    font-weight: 750;
+
+}
+
+
+
+.empresas-chart-empty-icon {
+
+    display: flex;
+
+    width: 48px;
+
+    height: 48px;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+
+    color: #64748B;
+
+    background: #F1F5F9;
+
+    border-radius: 15px;
+
+    font-size: 19px;
+
+}
+
+
+
+.empresas-chart-spinner {
+
+    width: 30px;
+
+    height: 30px;
+
+    border: 3px solid #DBEAFE;
+
+    border-top-color: #2563EB;
+
+    border-radius: 50%;
+
+
+
+    animation: empresas-chart-spin 0.8s linear infinite;
+
+}
+
+
+
+@keyframes empresas-chart-spin {
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+
+.empresas-chart-error p {
+
+    color: #B91C1C;
+
+}
+
+
+
+.empresas-chart-retry {
+
+    margin-top: 5px;
+
+    padding: 10px 17px;
+
+
+
+    color: #FFFFFF;
+
+    background: #2563EB;
+
+    border: none;
+
+    border-radius: 9px;
+
+
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+.empresas-chart-retry:hover {
+
+    background: #1D4ED8;
+
+}
+
+
+
+/* ==================================================
+
+   PIE DE LA TARJETA
+
+================================================== */
+
+
+
+.empresas-chart-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+
+
+    margin-top: 17px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid #EDF1F6;
+
+}
+
+
+
+.empresas-chart-legend {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+
+.empresas-chart-legend-dot {
+
+    width: 9px;
+
+    height: 9px;
+
+    background: #2563EB;
+
+    border-radius: 3px;
+
+}
+
+
+
+.empresas-chart-hint {
+
+    color: #94A3B8;
+
+    font-size: 11px;
+
+}
+
+
+
+/* ==================================================
+
+   MODAL
+
+================================================== */
+
+
+
+.empresas-modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+
+    padding: 20px;
+
+    background: rgba(15, 23, 42, 0.58);
+
+    backdrop-filter: blur(5px);
+
+    -webkit-backdrop-filter: blur(5px);
+
+}
+
+
+
+.empresas-modal {
+
+    display: flex;
+
+    width: 100%;
+
+    max-width: 1050px;
+
+    max-height: 88vh;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+
+
+    background: #FFFFFF;
+
+    border: 1px solid rgba(226, 232, 240, 0.9);
+
+    border-radius: 20px;
+
+
+
+    box-shadow: 0 25px 80px rgba(15, 23, 42, 0.25);
+
+}
+
+
+
+/* ==================================================
+
+   CABECERA DEL MODAL
+
+================================================== */
+
+
+
+.empresas-modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+
+
+    padding: 24px 27px 21px;
+
+    border-bottom: 1px solid #EDF1F6;
+
+}
+
+
+
+.empresas-modal-title-group {
+
+    min-width: 0;
+
+}
+
+
+
+.empresas-modal-eyebrow {
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.empresas-modal-header h2 {
+
+    margin: 0 0 8px;
+
+    color: #0F172A;
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+    line-height: 1.35;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+
+.empresas-modal-header p {
+
+    margin: 0;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+
+.empresas-modal-header p strong {
+
+    color: #334155;
+
+}
+
+
+
+.empresas-modal-close {
+
+    display: flex;
+
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+
+    color: #64748B;
+
+    background: #F1F5F9;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 10px;
+
+
+
+    cursor: pointer;
+
+    transition: background 0.2s ease, color 0.2s ease;
+
+}
+
+
+
+.empresas-modal-close:hover {
+
+    color: #0F172A;
+
+    background: #E2E8F0;
+
+}
+
+
+
+/* ==================================================
+
+   RESUMEN DEL MODAL
+
+================================================== */
+
+
+
+.empresas-modal-summary {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 12px;
+
+
+
+    margin: 20px 27px 22px;
+
+}
+
+
+
+.empresas-modal-summary>div {
+
+    display: flex;
+
+    min-width: 0;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+
+
+    padding: 15px 16px;
+
+    background: #F8FAFC;
+
+    border: 1px solid #E8EDF4;
+
+    border-radius: 12px;
+
+}
+
+
+
+.empresas-modal-summary>div:last-child {
+
+    background: #EFF6FF;
+
+    border-color: #DBEAFE;
+
+}
+
+
+
+.empresas-modal-summary span {
+
+    color: #64748B;
+
+    font-size: 11px;
+
+}
+
+
+
+.empresas-modal-summary strong {
+
+    color: #334155;
+
+    font-size: 14px;
+
+    font-weight: 750;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+
+.empresas-modal-summary .empresas-modal-count {
+
+    color: #1D4ED8;
+
+    font-size: 22px;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+
+/* ==================================================
+
+   ENCABEZADO DE TABLA
+
+================================================== */
+
+
+
+.empresas-modal-table-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 12px;
+
+
+
+    margin: 0 27px 12px;
+
+}
+
+
+
+.empresas-modal-table-heading h3 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 14px;
+
+    font-weight: 750;
+
+}
+
+
+
+.empresas-modal-table-heading span {
+
+    color: #94A3B8;
+
+    font-size: 11px;
+
+}
+
+
+
+/* ==================================================
+
+   TABLA
+
+================================================== */
+
+
+
+.empresas-modal-table-wrapper {
+
+    min-height: 100px;
+
+    overflow: auto;
+
+    margin: 0 27px;
+
+
+
+    border: 1px solid #E8EDF4;
+
+    border-radius: 12px;
+
+}
+
+
+
+.empresas-modal-table {
+
+    width: 100%;
+
+    border-collapse: separate;
+
+    border-spacing: 0;
+
+    text-align: left;
+
+}
+
+
+
+.empresas-modal-table th {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1;
+
+
+
+    padding: 13px 14px;
+
+
+
+    color: #475569;
+
+    background: #F1F5F9;
+
+    border-bottom: 1px solid #E2E8F0;
+
+
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+
+    white-space: nowrap;
+
+}
+
+
+
+.empresas-modal-table td {
+
+    padding: 13px 14px;
+
+    color: #475569;
+
+    border-bottom: 1px solid #EDF1F6;
+
+
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+
+.empresas-modal-table tbody tr {
+
+    transition: background 0.15s ease;
+
+}
+
+
+
+.empresas-modal-table tbody tr:hover {
+
+    background: #F8FAFC;
+
+}
+
+
+
+.empresas-modal-table tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+
+.empresas-modal-table .empresas-modal-ruc {
+
+    color: #1D4ED8;
+
+    font-weight: 750;
+
+    font-variant-numeric: tabular-nums;
+
+    white-space: nowrap;
+
+}
+
+
+
+.empresas-modal-table .empresas-modal-razon {
+
+    color: #0F172A;
+
+    font-weight: 600;
+
+}
+
+
+
+/* ==================================================
+
+   ESTADO DEL MODAL
+
+================================================== */
+
+
+
+.empresas-modal-state {
+
+    display: flex;
+
+    min-height: 210px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+
+
+    padding: 24px;
+
+    text-align: center;
+
+}
+
+
+
+.empresas-modal-state p {
+
+    margin: 0;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* ==================================================
+
+   PIE DEL MODAL
+
+================================================== */
+
+
+
+.empresas-modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding: 17px 27px;
+
+
+
+    border-top: 1px solid #EDF1F6;
+
+}
+
+
+
+.empresas-modal-footer button {
+
+    padding: 10px 22px;
+
+
+
+    color: #FFFFFF;
+
+    background: #2563EB;
+
+    border: none;
+
+    border-radius: 10px;
+
+
+
+    font-size: 12px;
+
+    font-weight: 750;
+
+    cursor: pointer;
+
+
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+.empresas-modal-footer button:hover {
+
+    background: #1D4ED8;
+
+}
+
+
+
+/* ==================================================
+
+   TABLET
+
+================================================== */
+
+
+
+@media (max-width: 900px) {
+
+
+
+    .empresas-chart-card {
+
+        padding: 22px;
+
+    }
+
+
+
+    .empresas-chart-header {
+
+        flex-direction: column;
+
+        gap: 18px;
+
+    }
+
+
+
+    .empresas-chart-total {
+
+        box-sizing: border-box;
+
+        width: 100%;
+
+    }
+
+
+
+    .empresas-chart-metrics {
+
+        gap: 15px;
+
+        justify-content: space-between;
+
+        padding: 16px;
+
+    }
+
+
+
+    .empresas-metric {
+
+        gap: 9px;
+
+    }
+
+
+
+    .empresas-modal {
+
+        max-height: 90vh;
+
+    }
+
+}
+
+
+
+/* ==================================================
+
+   MÓVIL
+
+================================================== */
+
+
+
+@media (max-width: 600px) {
+
+
+
+    .empresas-chart-card {
+
+        margin-top: 20px;
+
+        padding: 16px;
+
+        border-radius: 16px;
+
+    }
+
+
+
+    .empresas-chart-heading h2 {
+
+        font-size: 21px;
+
+        letter-spacing: -0.4px;
+
+    }
+
+
+
+    .empresas-chart-heading p {
+
+        font-size: 12px;
+
+    }
+
+
+
+    .empresas-chart-total {
+
+        min-width: 0;
+
+        padding: 14px;
+
+    }
+
+
+
+    .empresas-total-content strong {
+
+        font-size: 25px;
+
+    }
+
+
+
+    .empresas-chart-metrics {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 15px;
+
+    }
+
+
+
+    .empresas-metric-divider {
+
+        display: none;
+
+    }
+
+
+
+    .empresas-metric:last-child {
+
+        grid-column: 1 / -1;
+
+        padding-top: 13px;
+
+        border-top: 1px solid #E2E8F0;
+
+    }
+
+
+
+    .empresas-chart-scroll {
+
+        max-height: 500px;
+
+    }
+
+
+
+    .empresas-chart-footer {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+    .empresas-modal-overlay {
+
+        padding: 10px;
+
+    }
+
+    .empresas-modal {
+
+        max-height: 94vh;
+
+        border-radius: 15px;
+
+    }
+
+    .empresas-modal-header {
+
+        padding: 18px 16px;
+
+    }
+
+    .empresas-modal-header h2 {
+
+        font-size: 20px;
+
+    }
+
+    .empresas-modal-summary {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 8px;
+
+        margin: 14px 16px 18px;
+
+    }
+
+    .empresas-modal-summary>div {
+
+        padding: 12px;
+
+    }
+
+    .empresas-modal-summary>div:last-child {
+
+        grid-column: 1 / -1;
+
+    }
+
+    .empresas-modal-table-heading {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 5px;
+
+        margin: 0 16px 10px;
+
+    }
+
+    .empresas-modal-table-wrapper {
+
+        margin: 0 16px;
+
+    }
+
+    .empresas-modal-table th,
+
+    .empresas-modal-table td {
+
+        padding: 11px 10px;
+
+        font-size: 11px;
+
+    }
+
+    .empresas-modal-footer {
+
+        padding: 14px 16px;
+
+    }
+
+}
+
+/* ==================================================
+
+   EXPLICACIÓN DE COLORES
+
+================================================== */
+
+.empresas-chart-guide {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+    margin: 0 0 12px;
+
+    padding: 10px 13px;
+
+    color: #475569;
+
+    background: #F8FAFC;
+
+    border: 1px solid #EDF1F6;
+
+    border-radius: 10px;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+}
+
+.empresas-guide-dot {
+
+    width: 8px;
+
+    height: 8px;
+
+    flex-shrink: 0;
+
+    margin-top: 4px;
+
+    background: #2563EB;
+
+    border-radius: 50%;
+
+}
+
+/* ==================================================
+   GRÁFICA VERTICAL COMPACTA
+
+================================================== */
+
+.empresas-chart-scroll {
+
+    position: relative;
+
+    width: 100%;
+
+    max-height: 390px;
+
+    overflow-x: auto;
+
+    overflow-y: auto;
+
+    overscroll-behavior: contain;
+
+    background: #FFFFFF;
+
+    border: 1px solid #EDF1F6;
+
+    border-radius: 12px;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #CBD5E1 transparent;
+
+    /* Evita el contorno negro al enfocar el contenedor */
+    outline: none;
+
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+.empresas-chart-container {
+
+    position: relative;
+
+    width: 100%;
+
+    min-width: 850px;
+
+    padding: 4px 6px 0;
+
+    box-sizing: border-box;
+
+    /* Evita que aparezca un contorno al hacer clic */
+
+    outline: none;
+
+}
+
+/* Elimina el contorno de enfoque de Recharts */
+
+.empresas-chart-container .recharts-wrapper,
+
+.empresas-chart-container .recharts-surface,
+
+.empresas-chart-container svg,
+
+.empresas-chart-container svg:focus,
+
+.empresas-chart-container .recharts-wrapper:focus,
+
+.empresas-chart-container .recharts-surface:focus {
+
+    outline: none !important;
+
+    box-shadow: none !important;
+
+}
+
+/* Evita que los elementos SVG muestren un borde de enfoque */
+
+.empresas-chart-container .recharts-layer:focus,
+
+.empresas-chart-container .recharts-rectangle:focus {
+
+    outline: none !important;
+
+}
+
+/* Transición de las barras */
+
+.empresas-chart-container .recharts-bar-rectangle {
+
+    cursor: pointer;
+
+    transition:
+
+        opacity 0.18s ease,
+
+        filter 0.18s ease;
+
+}
+
+/* Resaltado al pasar el cursor */
+
+.empresas-chart-container .recharts-bar-rectangle:hover {
+
+    filter: brightness(0.88) saturate(1.2);
+
+    opacity: 1;
+
+}
+
+/* Etiquetas horizontales y sin contornos */
+
+.empresas-chart-container .recharts-cartesian-axis-tick {
+
+    outline: none;
+
+}
+
+.empresas-chart-container .recharts-cartesian-axis-tick-value {
+
+    fill: #64748B;
+
+    font-size: 10px;
+
+}
+
+/* ==================================================
+
+   SCROLLBAR
+
+================================================== */
+
+.empresas-chart-scroll::-webkit-scrollbar {
+
+    width: 7px;
+
+    height: 7px;
+
+}
+
+.empresas-chart-scroll::-webkit-scrollbar-thumb {
+
+    background: #CBD5E1;
+
+    border-radius: 10px;
+
+}
+
+.empresas-chart-scroll::-webkit-scrollbar-thumb:hover {
+
+    background: #94A3B8;
+
+}
+
+.empresas-chart-scroll::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+/* ==================================================
+
+   TABLET
+
+================================================== */
+
+@media (max-width: 900px) {
+
+    .empresas-chart-scroll {
+
+        max-height: 360px;
+
+    }
+
+}
+
+/* ==================================================
+   MÓVIL
+================================================== */
+
+@media (max-width: 600px) {
+
+    .empresas-chart-scroll {
+
+        max-height: 330px;
+
+        border-radius: 10px;
+
+    }
+
+    .empresas-chart-container {
+
+        min-width: 850px;
+    }
+
+    .empresas-chart-guide {
+
+        padding: 9px 11px;
+
+        font-size: 10px;
+
+    }
+
+}
+
+/* ==================================================
+   LISTA DE DEPARTAMENTOS
+   Nuevos estilos para el JSX desplegable.
+   Se conservan los estilos originales de la tarjeta,
+   métricas, estados, modal y tabla.
+================================================== */
+
+.empresas-departments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.empresas-department-card {
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #E7ECF3;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.empresas-department-card:hover,
+.empresas-department-card.is-open {
+    border-color: #BFDBFE;
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.055);
+}
+
+.empresas-department-trigger {
+    display: flex;
+    width: 100%;
+    min-height: 76px;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 18px;
+    color: inherit;
+    background: #FFFFFF;
+    border: 0;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.empresas-department-trigger:hover {
+    background: #F8FAFC;
+}
+
+.empresas-department-trigger:focus-visible,
+.empresas-province-card:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.25);
+    outline-offset: -3px;
+}
+
+.empresas-department-color {
+    width: 5px;
+    height: 42px;
+    flex: 0 0 5px;
+    border-radius: 8px;
+}
+
+.empresas-department-main {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.empresas-department-main strong {
+    overflow: hidden;
+    color: #0F172A;
+    font-size: 14px;
+    font-weight: 800;
+    text-overflow: ellipsis;
+}
+
+.empresas-department-main small,
+.empresas-department-total small {
+    color: #64748B;
+    font-size: 11px;
+}
+
+.empresas-department-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.empresas-department-total strong {
+    color: #1D4ED8;
+    font-size: 20px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.empresas-department-chevron {
+    display: flex;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    align-items: center;
+    justify-content: center;
+    color: #64748B;
+    background: #F1F5F9;
+    border-radius: 10px;
+    font-size: 12px;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.empresas-department-card.is-open .empresas-department-chevron {
+    color: #1D4ED8;
+    background: #DBEAFE;
+}
+
+/* PROVINCIAS DESPLEGADAS */
+.empresas-provinces-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 11px;
+    padding: 0 18px 18px 38px;
+    animation: empresas-provinces-in 0.2s ease-out;
+}
+
+@keyframes empresas-provinces-in {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.empresas-province-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 15px;
+    color: #0F172A;
+    background: #FAFBFD;
+    border: 1px solid #E7ECF3;
+    border-radius: 12px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease,
+        box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.empresas-province-card:hover:not(:disabled) {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+    box-shadow: 0 5px 13px rgba(37, 99, 235, 0.07);
+    transform: translateY(-2px);
+}
+
+.empresas-province-card:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.empresas-province-name {
+    max-width: 100%;
+    overflow: hidden;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.empresas-province-count {
+    margin-top: 8px;
+    color: #1D4ED8;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.empresas-province-caption {
+    margin-top: 2px;
+    color: #64748B;
+    font-size: 10px;
+}
+
+.empresas-province-action {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 11px;
+    color: #2563EB;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.empresas-province-action svg {
+    font-size: 9px;
+}
+
+/* AJUSTES RESPONSIVE PARA LAS NUEVAS TARJETAS */
+@media (max-width: 900px) {
+    .empresas-provinces-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .empresas-department-trigger {
+        min-height: 68px;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .empresas-department-main strong {
+        font-size: 13px;
+    }
+
+    .empresas-department-main small,
+    .empresas-department-total small {
+        font-size: 10px;
+    }
+
+    .empresas-department-total strong {
+        font-size: 17px;
+    }
+
+    .empresas-department-chevron {
+        width: 29px;
+        height: 29px;
+        flex-basis: 29px;
+    }
+
+    .empresas-provinces-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 0 12px 12px 27px;
+    }
+
+    .empresas-province-card {
+        padding: 11px;
+    }
+
+    .empresas-province-count {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .empresas-department-trigger {
+        gap: 8px;
+    }
+
+    .empresas-department-total strong {
+        font-size: 15px;
+    }
+
+    .empresas-provinces-grid {
+        grid-template-columns: 1fr;
+    }
+}

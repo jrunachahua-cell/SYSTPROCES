@@ -1,0 +1,528 @@
+/* ==========================================================
+   CONTENEDOR PRINCIPAL
+========================================================== */
+
+.selector-padrones {
+
+    width: 100%;
+
+    padding: 5px 0 25px;
+
+}
+
+
+/* ==========================================================
+   ENCABEZADO
+========================================================== */
+
+.selector-padrones__encabezado {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.selector-padrones__sobretitulo {
+
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: #1769D2;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+}
+
+
+.selector-padrones__titulo h2 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+}
+
+
+.selector-padrones__titulo p {
+
+    max-width: 650px;
+
+    margin: 8px 0 0;
+
+    color: #64748B;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==========================================================
+   CONTADOR
+========================================================== */
+
+.selector-padrones__contador {
+
+    min-width: 145px;
+
+    padding: 14px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .06);
+
+}
+
+
+.selector-padrones__contador strong {
+
+    color: #1769D2;
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+}
+
+
+.selector-padrones__contador span {
+
+    margin-top: 4px;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+
+/* ==========================================================
+   GRID DE PADRONES
+========================================================== */
+
+.selector-padrones__grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+
+/* ==========================================================
+   TARJETA
+========================================================== */
+
+.padron-card {
+
+    position: relative;
+
+    min-width: 0;
+
+    min-height: 265px;
+
+    padding: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    text-align: left;
+
+    background: #FFFFFF;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .05);
+
+    transition: .25s ease;
+
+    font-family: inherit;
+
+}
+
+
+/* ==========================================================
+   TARJETA DISPONIBLE
+========================================================== */
+
+.padron-card--activo {
+
+    cursor: pointer;
+
+}
+
+
+.padron-card--activo:hover {
+
+    border-color: #1769D2;
+
+    box-shadow: 0 12px 30px rgba(23, 105, 210, .12);
+
+    transform: translateY(-4px);
+
+}
+
+
+.padron-card--activo:focus-visible {
+
+    outline: 3px solid rgba(23, 105, 210, .25);
+
+    outline-offset: 3px;
+
+}
+
+
+/* ==========================================================
+   TARJETA BLOQUEADA
+========================================================== */
+
+.padron-card--bloqueado {
+
+    background: #F8FAFC;
+
+    border-color: #E2E8F0;
+
+    cursor: not-allowed;
+
+}
+
+
+.padron-card--bloqueado .padron-card__icono {
+
+    background: #F1F5F9;
+
+    color: #94A3B8;
+
+}
+
+
+.padron-card--bloqueado .padron-card__contenido h3 {
+
+    color: #64748B;
+
+}
+
+
+.padron-card--bloqueado .padron-card__contenido p {
+
+    color: #94A3B8;
+
+}
+
+
+/* ==========================================================
+   PARTE SUPERIOR
+========================================================== */
+
+.padron-card__superior {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+}
+
+
+.padron-card__numero {
+
+    color: #94A3B8;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ==========================================================
+   ESTADO
+========================================================== */
+
+.padron-card__estado {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 6px 11px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+
+.padron-card__estado--disponible {
+
+    background: #E8F8EF;
+
+    color: #15803D;
+
+}
+
+
+.padron-card__estado--proximamente {
+
+    background: #F1F5F9;
+
+    color: #64748B;
+
+}
+
+
+.padron-card__estado-punto {
+
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: currentColor;
+
+}
+
+
+/* ==========================================================
+   ICONO DEL VEHÍCULO
+========================================================== */
+
+.padron-card__icono {
+
+    width: 58px;
+
+    height: 58px;
+
+    margin: 22px 0 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+    font-size: 27px;
+
+    transition: .25s ease;
+
+}
+
+
+.padron-card--activo:hover .padron-card__icono {
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+}
+
+
+/* ==========================================================
+   CONTENIDO
+========================================================== */
+
+.padron-card__contenido {
+
+    flex: 1;
+
+}
+
+
+.padron-card__contenido h3 {
+
+    margin: 0 0 9px;
+
+    color: #0F172A;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+}
+
+
+.padron-card__contenido p {
+
+    margin: 0;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==========================================================
+   PIE DE TARJETA
+========================================================== */
+
+.padron-card__pie {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-top: 22px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #E2E8F0;
+
+    color: #1769D2;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.padron-card--bloqueado .padron-card__pie {
+
+    color: #94A3B8;
+
+}
+
+
+.padron-card__flecha {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 16px;
+
+    transition: transform .25s ease;
+
+}
+
+
+.padron-card--activo:hover .padron-card__flecha {
+
+    transform: translateX(5px);
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1100px) {
+
+    .selector-padrones__grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .selector-padrones__encabezado {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+    .selector-padrones__contador {
+
+        width: 100%;
+
+        flex-direction: row;
+
+        gap: 10px;
+
+    }
+
+    .selector-padrones__grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .selector-padrones__titulo h2 {
+
+        font-size: 25px;
+
+    }
+
+    .padron-card {
+
+        min-height: 245px;
+
+    }
+
+}

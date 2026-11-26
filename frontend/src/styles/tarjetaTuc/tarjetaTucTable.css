@@ -1,0 +1,98 @@
+/* =====================================================
+   TABLA TARJETA TUC
+   ===================================================== */
+
+.tarjeta-tuc-table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+
+/*
+   DataTable es reutilizado desde common.
+   Este archivo solamente controla el contenedor
+   específico del módulo.
+*/
+/* ==========================================================
+   AJUSTE DE TABLA
+========================================================== */
+
+.tarjeta-tuc-table-wrapper table {
+
+    width: 100%;
+
+}
+
+/* ==========================================================
+   CELDAS
+========================================================== */
+
+.tarjeta-tuc-table-wrapper th {
+
+    white-space: nowrap;
+
+}
+
+
+.tarjeta-tuc-table-wrapper td {
+
+    vertical-align: middle;
+
+}
+
+
+/* ==========================================================
+   SERIE
+========================================================== */
+
+.tarjeta-tuc-table-wrapper td:first-child {
+
+    font-weight: 600;
+
+    color: #1769D2;
+
+    white-space: nowrap;
+
+}
+
+/* ==========================================================
+   PLACA
+========================================================== */
+
+.tarjeta-tuc-table-wrapper td:nth-child(2) {
+
+    font-weight: 600;
+
+    color: #e00000;
+
+
+}
+
+/* ==========================================================
+   CONDICION
+========================================================== */
+
+.tarjeta-tuc-table-wrapper td:nth-child(6) {
+
+    font-weight: 600;
+
+    color: #02001d;
+
+}
+
+/* =====================================================
+   CONTENEDOR EN PANTALLAS PEQUEÑAS
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .tarjeta-tuc-table-wrapper {
+
+        overflow-x: auto;
+
+    }
+
+}

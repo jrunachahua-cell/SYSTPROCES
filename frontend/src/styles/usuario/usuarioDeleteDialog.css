@@ -1,0 +1,316 @@
+/*==================================================*
+* OVERLAY
+*==================================================*/
+
+.delete-dialog-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, .55);
+
+    backdrop-filter: blur(7px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 10000;
+
+    animation: deleteFade .20s ease;
+
+}
+
+
+/*==================================================*
+* PANEL
+*==================================================*/
+
+.delete-dialog {
+
+    width: 420px;
+
+    max-width: 90%;
+
+    background: #FFFFFF;
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, .25);
+
+    animation: deleteZoom .20s ease;
+
+}
+
+
+/*==================================================*
+* ICONO
+*==================================================*/
+
+.delete-dialog-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background: #FEF2F2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 28px;
+
+}
+
+
+/*==================================================*
+* TITULO
+*==================================================*/
+
+.delete-dialog h3 {
+
+    margin: 0;
+
+    font-size: 22px;
+
+    color: #0F172A;
+
+}
+
+
+/*==================================================*
+* MENSAJE
+*==================================================*/
+
+.delete-dialog p {
+
+    margin: 12px 0 18px;
+
+    color: #64748B;
+
+    font-size: 15px;
+
+}
+
+
+/*==================================================*
+* USUARIO
+*==================================================*/
+
+.delete-dialog-user {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding: 13px 16px;
+
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+
+    background: #F8FAFC;
+
+    border: 1px solid #E2E8F0;
+
+}
+
+
+.delete-dialog-user strong {
+
+    font-size: 16px;
+
+    color: #1E293B;
+
+}
+
+
+.delete-dialog-user span {
+
+    font-size: 14px;
+
+    color: #64748B;
+
+}
+
+
+/*==================================================*
+* ADVERTENCIA
+*==================================================*/
+
+.delete-dialog-warning {
+
+    padding: 12px 15px;
+
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    background: #FFF7ED;
+
+    border: 1px solid #FED7AA;
+
+    color: #9A3412;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+}
+
+
+/*==================================================*
+* BOTONES
+*==================================================*/
+
+.delete-dialog-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+/*==================================================*
+* CANCELAR
+*==================================================*/
+
+.delete-dialog-cancel,
+
+.delete-dialog-confirm {
+
+    min-width: 140px;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+}
+
+
+.delete-dialog-cancel {
+
+    background: #EEF2F7;
+
+    color: #334155;
+
+}
+
+
+.delete-dialog-cancel:hover {
+
+    background: #E2E8F0;
+
+}
+
+
+/*==================================================*
+* ELIMINAR
+*==================================================*/
+
+.delete-dialog-confirm {
+
+    background: linear-gradient(135deg,
+            #DC2626,
+            #EF4444);
+
+    color: #FFFFFF;
+
+}
+
+
+.delete-dialog-confirm:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 10px 22px rgba(220, 38, 38, .25);
+
+}
+
+
+/*==================================================*
+* DISABLED
+*==================================================*/
+
+.delete-dialog button:disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+}
+
+
+/*==================================================*
+* ANIMACIONES
+*==================================================*/
+
+@keyframes deleteFade {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+@keyframes deleteZoom {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.92);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}

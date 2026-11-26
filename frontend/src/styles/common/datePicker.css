@@ -1,0 +1,116 @@
+/* ============================================================
+   DATE PICKER
+============================================================ */
+
+.date-picker {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================================
+   LABEL
+============================================================ */
+
+.date-picker-label {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 4px;
+
+    width: fit-content;
+    margin: 0 0 6px 0;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1d4ed8;
+}
+
+.date-picker-required {
+    display: inline !important;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+/* ============================================================
+   INPUT
+============================================================ */
+
+.date-picker-input {
+    display: block;
+
+    width: 100%;
+    height: 40px;
+    min-height: 40px;
+
+    box-sizing: border-box;
+
+    padding: 0 12px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+
+    background: #ffffff;
+    color: #374151;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.date-picker-input:hover:not(:disabled) {
+    border-color: #9ca3af;
+}
+
+.date-picker-input:focus {
+    outline: none;
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 2px rgba(37, 99, 235, 0.10);
+}
+
+/* ============================================================
+   ICONO NATIVO
+============================================================ */
+
+.date-picker-input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.75;
+}
+
+.date-picker-input::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* ============================================================
+   DESHABILITADO
+============================================================ */
+
+.date-picker-input:disabled {
+    background: #f3f4f6;
+    color: #9ca3af;
+
+    cursor: not-allowed;
+}
+
+.date-picker-input:disabled::-webkit-calendar-picker-indicator {
+    cursor: not-allowed;
+    opacity: 0.4;
+}

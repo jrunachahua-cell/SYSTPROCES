@@ -1,0 +1,365 @@
+/* ==========================================================
+   CONTENEDOR
+========================================================== */
+
+.reporte-filtros {
+
+    width: 100%;
+
+    background: #FFFFFF;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, .06);
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.reporte-filtros-header {
+
+    margin-bottom: 18px;
+
+}
+
+
+.reporte-filtros-header h2 {
+
+    margin: 0;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    color: #0F172A;
+
+}
+
+
+.reporte-filtros-header p {
+
+    margin: 5px 0 0;
+
+    font-size: 13px;
+
+    color: #64748B;
+
+}
+
+
+/* ==========================================================
+   CONTENIDO
+========================================================== */
+
+.reporte-filtros-content {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* ==========================================================
+   GRUPO
+========================================================== */
+
+.reporte-filtro-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+    min-width: 170px;
+
+}
+
+
+.reporte-filtro-group label {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #475569;
+
+}
+
+
+/* ==========================================================
+   INPUT
+========================================================== */
+
+.reporte-filtro-group input,
+
+.reporte-filtro-group select {
+
+    height: 44px;
+
+    padding: 0 12px;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 11px;
+
+    background: #FFFFFF;
+
+    color: #374151;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition: all .2s ease;
+
+}
+
+
+.reporte-filtro-group input {
+
+    min-width: 160px;
+
+}
+
+
+.reporte-filtro-group select {
+
+    min-width: 190px;
+
+    cursor: pointer;
+
+}
+
+
+.reporte-filtro-group input:focus,
+
+.reporte-filtro-group select:focus {
+
+    border-color: #2563EB;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .08);
+
+}
+
+
+/* ==========================================================
+   ACCIONES
+========================================================== */
+
+.reporte-filtros-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-left: auto;
+
+}
+
+
+/* ==========================================================
+   GENERAR
+========================================================== */
+
+.reporte-btn-generar {
+
+    height: 44px;
+
+    padding: 0 18px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.reporte-btn-generar:hover {
+
+    background: #1258B3;
+
+}
+
+
+.reporte-btn-generar:disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ==========================================================
+   LIMPIAR
+========================================================== */
+
+.reporte-btn-limpiar,
+
+.reporte-btn-refresh {
+
+    width: 44px;
+
+    height: 44px;
+
+    border: 1px solid #D7DEE8;
+
+    border-radius: 11px;
+
+    background: #FFFFFF;
+
+    color: #64748B;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all .2s ease;
+
+}
+
+
+.reporte-btn-limpiar:hover {
+
+    color: #DC2626;
+
+    border-color: #DC2626;
+
+    background: #FFF8F8;
+
+}
+
+
+.reporte-btn-refresh:hover {
+
+    color: #2563EB;
+
+    border-color: #2563EB;
+
+    background: #F8FAFF;
+
+}
+
+
+.reporte-btn-limpiar:disabled,
+
+.reporte-btn-refresh:disabled {
+
+    opacity: .5;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 1000px) {
+
+    .reporte-filtros-content {
+
+        align-items: stretch;
+
+    }
+
+
+    .reporte-filtro-group {
+
+        flex: 1;
+
+    }
+
+
+    .reporte-filtro-group input,
+
+    .reporte-filtro-group select {
+
+        width: 100%;
+
+    }
+
+
+    .reporte-filtros-actions {
+
+        width: 100%;
+
+        margin-left: 0;
+
+    }
+
+
+    .reporte-btn-generar {
+
+        flex: 1;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .reporte-filtro-group {
+
+        min-width: 100%;
+
+    }
+
+
+    .reporte-filtros-actions {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .reporte-btn-generar {
+
+        width: 100%;
+
+        flex: none;
+
+    }
+
+}

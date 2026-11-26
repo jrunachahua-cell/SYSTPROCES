@@ -1,0 +1,135 @@
+/*==================================================
+OVERLAY
+==================================================*/
+
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, .55);
+
+    backdrop-filter: blur(8px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 9999;
+
+    animation: fade .25s;
+
+}
+
+/*==================================================
+VENTANA
+==================================================*/
+
+.modal-window {
+
+    width: 95%;
+
+    background: #FFF;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    animation: zoom .25s;
+
+    box-shadow: 0 30px 70px rgba(0, 0, 0, .25);
+
+}
+
+/*==================================================
+HEADER
+==================================================*/
+
+.modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 22px 30px;
+
+    border-bottom: 1px solid #E5E7EB;
+
+}
+
+.modal-header h2 {
+
+    font-size: 24px;
+
+    color: #0F172A;
+
+}
+
+.modal-header button {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    background: #F1F5F9;
+
+    font-size: 18px;
+
+}
+
+/*==================================================
+BODY
+==================================================*/
+
+.modal-body {
+
+    padding: 30px;
+
+}
+
+/*==================================================
+ANIMACIONES
+==================================================*/
+
+@keyframes fade {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes zoom {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.9);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}

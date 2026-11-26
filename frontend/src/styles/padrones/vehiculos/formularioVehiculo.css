@@ -1,0 +1,317 @@
+.formulario-vehiculo {
+    width: 100%;
+    max-width: 1100px;
+    margin: 25px auto 0;
+}
+
+.formulario-vehiculo__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.formulario-vehiculo__eyebrow {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.formulario-vehiculo__header h3 {
+    margin: 8px 0;
+    color: #0f172a;
+    font-size: 23px;
+    font-weight: 750;
+}
+
+.formulario-vehiculo__header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.formulario-vehiculo__placa {
+    padding: 12px 18px;
+    border: 1px solid #bfdbfe;
+    border-radius: 11px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.formulario-vehiculo__error {
+    margin-bottom: 18px;
+    padding: 13px 15px;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.formulario-vehiculo__seccion {
+    margin-bottom: 20px;
+    padding: 23px;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, .035);
+}
+
+.formulario-vehiculo__seccion h4 {
+    margin: 0 0 20px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #172554;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.formulario-vehiculo__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.formulario-vehiculo__grid label,
+.modal-baja-vehiculo label {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.formulario-vehiculo__grid input,
+.formulario-vehiculo__grid select,
+.formulario-vehiculo__grid textarea,
+.modal-baja-vehiculo textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.formulario-vehiculo__grid input,
+.formulario-vehiculo__grid select {
+    height: 46px;
+}
+
+.formulario-vehiculo__grid textarea,
+.modal-baja-vehiculo textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.formulario-vehiculo__grid input:focus,
+.formulario-vehiculo__grid select:focus,
+.formulario-vehiculo__grid textarea:focus,
+.modal-baja-vehiculo textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .10);
+}
+
+.formulario-vehiculo__grid input:disabled {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+.formulario-vehiculo__completo {
+    grid-column: 1 / -1;
+}
+
+.formulario-vehiculo__check-edicion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 13px 15px;
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #1e40af;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.formulario-vehiculo__check-edicion input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+}
+
+.formulario-vehiculo__acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 5px 0 15px;
+}
+
+.formulario-vehiculo__acciones button {
+    min-width: 155px;
+    height: 46px;
+    padding: 0 19px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.formulario-vehiculo__cancelar {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #475569;
+}
+
+.formulario-vehiculo__cancelar:hover {
+    background: #f8fafc;
+}
+
+.formulario-vehiculo__guardar {
+    border: 1px solid #1769d2;
+    background: #1769d2;
+    color: #fff;
+    box-shadow: 0 5px 13px rgba(23, 105, 210, .15);
+}
+
+.formulario-vehiculo__guardar:hover {
+    background: #1258b3;
+}
+
+.formulario-vehiculo__acciones button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* MODAL DE BAJA */
+
+.modal-baja-vehiculo__fondo {
+    position: fixed;
+    z-index: 1200;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, .55);
+}
+
+.modal-baja-vehiculo {
+    width: 100%;
+    max-width: 490px;
+    padding: 28px;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, .20);
+}
+
+.modal-baja-vehiculo__icono {
+    display: grid;
+    width: 45px;
+    height: 45px;
+    place-items: center;
+    border-radius: 13px;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.modal-baja-vehiculo h3 {
+    margin: 17px 0 9px;
+    color: #0f172a;
+    font-size: 20px;
+}
+
+.modal-baja-vehiculo>p {
+    margin: 0 0 22px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.modal-baja-vehiculo__acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-baja-vehiculo__acciones button {
+    min-height: 43px;
+    padding: 0 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.modal-baja-vehiculo__acciones button:first-child {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #475569;
+}
+
+.modal-baja-vehiculo__acciones button:last-child {
+    border: 1px solid #dc2626;
+    background: #dc2626;
+    color: #fff;
+}
+
+.modal-baja-vehiculo__acciones button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+    .formulario-vehiculo__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-vehiculo__completo {
+        grid-column: auto;
+    }
+
+    .formulario-vehiculo__seccion {
+        padding: 17px;
+    }
+
+    .formulario-vehiculo__header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .formulario-vehiculo__acciones {
+        flex-direction: column-reverse;
+    }
+
+    .formulario-vehiculo__acciones button {
+        width: 100%;
+    }
+
+    .modal-baja-vehiculo__acciones {
+        flex-direction: column-reverse;
+    }
+
+    .modal-baja-vehiculo__acciones button {
+        width: 100%;
+    }
+}

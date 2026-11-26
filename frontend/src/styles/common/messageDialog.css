@@ -1,0 +1,109 @@
+/*==================================================*
+* CONTENEDOR
+*==================================================*/
+
+.message-dialog {
+
+    text-align: center;
+
+}
+
+
+/*==================================================*
+* ICONO
+*==================================================*/
+
+.message-dialog-icon {
+
+    width: 64px;
+
+    height: 64px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #FEF3C7;
+
+    color: #D97706;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+
+/*==================================================*
+* MENSAJE
+*==================================================*/
+
+.message-dialog-content p {
+
+    margin: 0;
+
+    color: #475569;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+}
+
+
+/*==================================================*
+* BOTONES
+*==================================================*/
+
+.message-dialog-actions {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 25px;
+
+}
+
+
+.message-dialog-button {
+
+    min-width: 140px;
+
+    height: 44px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg,
+            #1565C0,
+            #42A5F5);
+
+    color: #FFF;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+}
+
+
+.message-dialog-button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 20px rgba(21, 101, 192, .20);
+
+}

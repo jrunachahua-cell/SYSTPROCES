@@ -1,0 +1,121 @@
+/* =========================================================
+   CONTENEDOR DATA TABLE
+   ========================================================= */
+
+.codigo-empresa-table-wrapper .data-table {
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   TABLA
+   ========================================================= */
+
+.codigo-empresa-table-wrapper table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+/* =========================================================
+   CELDAS
+   ========================================================= */
+
+.codigo-empresa-table-wrapper td {
+
+    padding: 15px 16px;
+
+    font-size: 14px;
+
+    color: #374151;
+
+    border-bottom: 1px solid #eef2f7;
+
+    vertical-align: middle;
+
+}
+
+
+.codigo-empresa-table-wrapper tbody tr {
+
+    transition: background 0.15s ease;
+
+}
+
+
+.codigo-empresa-table-wrapper tbody tr:hover {
+
+    background: #f8fafc;
+
+}
+
+
+.codigo-empresa-table-wrapper tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+/* ==========================================================
+NUEVO CODIGO
+========================================================== */
+
+.codigo-empresa-table-wrapper td:first-child {
+
+    font-weight: 600;
+
+    color: #1769D2;
+
+    white-space: nowrap;
+
+}
+
+
+/* ==========================================================
+CODIGO ANTERIOR
+========================================================== */
+
+.codigo-empresa-table-wrapper td:nth-child(2) {
+
+    font-weight: 600;
+
+    color: #e00000;
+
+}
+
+/* ==========================================================
+SERVICIO
+========================================================== */
+
+.codigo-empresa-table-wrapper td:nth-child(4) {
+
+    font-weight: 600;
+
+    color: #000000;
+
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .codigo-empresa-table-wrapper {
+
+        overflow-x: auto;
+
+    }
+
+
+    .codigo-empresa-table-wrapper table {
+
+        min-width: 900px;
+
+    }
+
+}

@@ -1,0 +1,448 @@
+/* ==========================================================
+   CONTENEDOR PRINCIPAL
+========================================================== */
+
+.navegacion-padron {
+
+    width: 100%;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ==========================================================
+   ENCABEZADO
+========================================================== */
+
+.navegacion-padron__encabezado {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.navegacion-padron__encabezado-superior {
+
+    display: flex;
+
+    justify-content: flex-start;
+
+}
+
+
+/* ==========================================================
+   BOTÓN VOLVER
+   ESTILO BASADO EN EMPRESA-BTN-NUEVO
+========================================================== */
+
+.navegacion-padron__volver {
+
+    height: 30px;
+
+    padding: 0 17px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+    box-shadow: 0 6px 16px rgba(23, 105, 210, .18);
+
+}
+
+
+.navegacion-padron__volver:hover {
+
+    background: #1258B3;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 8px 20px rgba(23, 105, 210, .25);
+
+}
+
+
+.navegacion-padron__volver:active {
+
+    transform: translateY(0);
+
+}
+
+
+.navegacion-padron__volver:focus-visible {
+
+    outline: 3px solid rgba(23, 105, 210, .25);
+
+    outline-offset: 3px;
+
+}
+
+
+/* ==========================================================
+   IDENTIDAD DEL PADRÓN
+========================================================== */
+
+.navegacion-padron__identidad {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+.navegacion-padron__icono {
+
+    width: 58px;
+
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+    font-size: 26px;
+
+}
+
+
+.navegacion-padron__identidad-texto {
+
+    min-width: 0;
+
+}
+
+
+.navegacion-padron__identidad-texto>span {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #1769D2;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.1px;
+
+}
+
+
+.navegacion-padron__identidad h2 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+}
+
+
+.navegacion-padron__identidad p {
+
+    margin: 5px 0 0;
+
+    color: #64748B;
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================================
+   NAVEGACIÓN DE PESTAÑAS
+========================================================== */
+
+.navegacion-padron__pestanas {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 13px;
+
+    padding: 7px;
+
+    background: #F1F5F9;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 17px;
+
+}
+
+
+/* ==========================================================
+   PESTAÑA
+========================================================== */
+
+.navegacion-padron__pestana {
+
+    min-width: 0;
+
+    min-height: 75px;
+
+    padding: 12px 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    border: 1px solid transparent;
+
+    border-radius: 13px;
+
+    background: transparent;
+
+    color: #64748B;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+
+.navegacion-padron__pestana:hover {
+
+    background: #FFFFFF;
+
+    border-color: #D7DEE8;
+
+    color: #1769D2;
+
+}
+
+
+/* ==========================================================
+   PESTAÑA ACTIVA
+========================================================== */
+
+.navegacion-padron__pestana--activa {
+
+    background: #FFFFFF;
+
+    border-color: #D7DEE8;
+
+    color: #1769D2;
+
+    box-shadow: 0 5px 15px rgba(15, 23, 42, .06);
+
+}
+
+
+.navegacion-padron__pestana--activa:hover {
+
+    background: #FFFFFF;
+
+}
+
+
+/* ==========================================================
+   ICONO DE PESTAÑA
+========================================================== */
+
+.navegacion-padron__pestana-icono {
+
+    width: 43px;
+
+    height: 43px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+    font-size: 18px;
+
+    transition: .25s ease;
+
+}
+
+
+.navegacion-padron__pestana--activa .navegacion-padron__pestana-icono {
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+}
+
+
+/* ==========================================================
+   TEXTO DE PESTAÑA
+========================================================== */
+
+.navegacion-padron__pestana-texto {
+
+    min-width: 0;
+
+    flex: 1;
+
+}
+
+
+.navegacion-padron__pestana-texto strong {
+
+    display: block;
+
+    color: #334155;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.navegacion-padron__pestana--activa .navegacion-padron__pestana-texto strong {
+
+    color: #1769D2;
+
+}
+
+
+.navegacion-padron__pestana-texto small {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #94A3B8;
+
+    font-size: 11px;
+
+}
+
+
+/* ==========================================================
+   NÚMERO DE PESTAÑA
+========================================================== */
+
+.navegacion-padron__pestana-numero {
+
+    flex-shrink: 0;
+
+    color: #94A3B8;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 850px) {
+
+    .navegacion-padron__pestanas {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .navegacion-padron__pestana {
+
+        min-height: 65px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navegacion-padron__identidad {
+
+        align-items: flex-start;
+
+    }
+
+    .navegacion-padron__identidad h2 {
+
+        font-size: 20px;
+
+    }
+
+    .navegacion-padron__identidad p {
+
+        font-size: 13px;
+
+    }
+
+    .navegacion-padron__icono {
+
+        width: 49px;
+
+        height: 49px;
+
+        font-size: 22px;
+
+    }
+
+}

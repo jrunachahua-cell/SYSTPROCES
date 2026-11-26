@@ -1,0 +1,686 @@
+/* ==========================================================
+   OVERLAY
+========================================================== */
+
+.empresa-resultado-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, .45);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    z-index: 2000;
+
+}
+
+
+/* ==========================================================
+   MODAL
+========================================================== */
+
+.empresa-resultado-modal {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    max-height: 90vh;
+
+    background: #FFFFFF;
+
+    border-radius: 22px;
+
+    box-shadow: 0 25px 70px rgba(15, 23, 42, .20);
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.empresa-resultado-header {
+
+    padding: 24px 28px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #E2E8F0;
+
+}
+
+
+.empresa-resultado-titulo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.empresa-resultado-icono-exito {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E8F8EF;
+
+    color: #16A34A;
+
+    font-size: 23px;
+
+}
+
+
+.empresa-resultado-titulo h2 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+}
+
+
+.empresa-resultado-titulo p {
+
+    margin: 5px 0 0;
+
+    color: #64748B;
+
+    font-size: 14px;
+
+}
+
+
+.empresa-resultado-close {
+
+    width: 36px;
+
+    height: 36px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: transparent;
+
+    color: #64748B;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.empresa-resultado-close:hover {
+
+    background: #F1F5F9;
+
+    color: #0F172A;
+
+}
+
+
+/* ==========================================================
+   RESUMEN
+========================================================== */
+
+.empresa-resultado-resumen {
+
+    padding: 22px 28px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 14px;
+
+}
+
+
+.resultado-stat {
+
+    min-height: 82px;
+
+    padding: 14px 16px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    border: 1px solid #E2E8F0;
+
+    background: #FFFFFF;
+
+}
+
+
+.resultado-stat-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 17px;
+
+}
+
+
+.resultado-stat strong {
+
+    display: block;
+
+    font-size: 22px;
+
+    line-height: 1;
+
+    color: #0F172A;
+
+}
+
+
+.resultado-stat span {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+/* TOTAL */
+
+.resultado-stat.total .resultado-stat-icon {
+
+    background: #E8F1FF;
+
+    color: #1769D2;
+
+}
+
+
+/* INSERTADOS */
+
+.resultado-stat.insertados .resultado-stat-icon {
+
+    background: #E8F8EF;
+
+    color: #16A34A;
+
+}
+
+.resultado-stat.insertados strong {
+
+    color: #16A34A;
+
+}
+
+
+/* DUPLICADOS */
+
+.resultado-stat.duplicados .resultado-stat-icon {
+
+    background: #FFF7E6;
+
+    color: #D97706;
+
+}
+
+.resultado-stat.duplicados strong {
+
+    color: #D97706;
+
+}
+
+
+/* ERRORES */
+
+.resultado-stat.errores .resultado-stat-icon {
+
+    background: #FEECEC;
+
+    color: #DC2626;
+
+}
+
+.resultado-stat.errores strong {
+
+    color: #DC2626;
+
+}
+
+
+/* ==========================================================
+   DETALLE
+========================================================== */
+
+.empresa-resultado-detalle {
+
+    padding: 0 28px 20px;
+
+    min-height: 0;
+
+}
+
+
+.empresa-resultado-detalle-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+
+}
+
+
+.empresa-resultado-detalle-header h3 {
+
+    margin: 0;
+
+    color: #0F172A;
+
+    font-size: 16px;
+
+}
+
+
+.empresa-resultado-detalle-header p {
+
+    margin: 4px 0 0;
+
+    color: #64748B;
+
+    font-size: 13px;
+
+}
+
+
+.empresa-resultado-detalle-header>span {
+
+    min-width: 30px;
+
+    height: 30px;
+
+    padding: 0 9px;
+
+    border-radius: 9px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #F1F5F9;
+
+    color: #475569;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+/* ==========================================================
+   LISTA
+========================================================== */
+
+.empresa-resultado-lista {
+
+    max-height: 260px;
+
+    overflow-y: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    padding-right: 4px;
+
+}
+
+
+.empresa-resultado-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 13px 15px;
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 13px;
+
+    background: #F8FAFC;
+
+}
+
+
+.resultado-item-icon {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #FFF7E6;
+
+    color: #D97706;
+
+}
+
+
+.resultado-item-contenido {
+
+    min-width: 0;
+
+    flex: 1;
+
+}
+
+
+.resultado-item-fila {
+
+    color: #64748B;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.resultado-item-datos {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 3px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.resultado-item-datos strong {
+
+    color: #0F172A;
+
+    font-size: 13px;
+
+}
+
+
+.resultado-item-datos span {
+
+    color: #64748B;
+
+    font-size: 12px;
+
+}
+
+
+.resultado-item-mensaje {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    margin-top: 7px;
+
+    color: #B45309;
+
+    font-size: 12px;
+
+}
+
+
+.resultado-item-mensaje svg {
+
+    flex-shrink: 0;
+
+}
+
+
+/* ==========================================================
+   SIN DETALLE
+========================================================== */
+
+.empresa-resultado-sin-detalle {
+
+    margin: 0 28px 20px;
+
+    padding: 18px;
+
+    border-radius: 13px;
+
+    background: #F0FDF4;
+
+    border: 1px solid #BBF7D0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #16A34A;
+
+}
+
+
+.empresa-resultado-sin-detalle>svg {
+
+    font-size: 20px;
+
+}
+
+
+.empresa-resultado-sin-detalle strong {
+
+    display: block;
+
+    color: #166534;
+
+    font-size: 13px;
+
+}
+
+
+.empresa-resultado-sin-detalle span {
+
+    display: block;
+
+    margin-top: 3px;
+
+    color: #4D7C0F;
+
+    font-size: 12px;
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.empresa-resultado-footer {
+
+    padding: 16px 28px;
+
+    border-top: 1px solid #E2E8F0;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+}
+
+
+.empresa-resultado-btn {
+
+    height: 42px;
+
+    padding: 0 22px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #1769D2;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+}
+
+
+.empresa-resultado-btn:hover {
+
+    background: #1258B3;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 750px) {
+
+    .empresa-resultado-resumen {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .empresa-resultado-overlay {
+
+        padding: 12px;
+
+    }
+
+
+    .empresa-resultado-header {
+
+        padding: 18px;
+
+    }
+
+
+    .empresa-resultado-resumen {
+
+        padding: 18px;
+
+    }
+
+
+    .empresa-resultado-detalle {
+
+        padding-left: 18px;
+
+        padding-right: 18px;
+
+    }
+
+
+    .empresa-resultado-footer {
+
+        padding: 14px 18px;
+
+    }
+
+}

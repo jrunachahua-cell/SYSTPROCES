@@ -1,0 +1,49 @@
+/* ==========================================================
+   ESTADO DEL USUARIO
+========================================================== */
+
+.usuario-view-status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 80px;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* ==========================================================
+   ACTIVO
+========================================================== */
+
+.usuario-view-status.activo {
+
+    background: #E8F8EF;
+
+    color: #16A34A;
+
+}
+
+
+/* ==========================================================
+   INACTIVO
+========================================================== */
+
+.usuario-view-status.inactivo {
+
+    background: #FEECEC;
+
+    color: #DC2626;
+
+}

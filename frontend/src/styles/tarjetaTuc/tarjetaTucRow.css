@@ -1,0 +1,125 @@
+/* =====================================================
+   FILA TARJETA TUC
+   ===================================================== */
+
+.tarjeta-tuc-table-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+}
+
+
+/* =====================================================
+   BOTONES
+   ===================================================== */
+
+.tarjeta-tuc-table-btn {
+
+    width: 34px;
+
+    height: 34px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+
+}
+
+
+.tarjeta-tuc-table-btn:hover {
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =====================================================
+   VER
+   ===================================================== */
+
+.tarjeta-tuc-btn-view {
+
+    background: #EFF6FF;
+
+    color: #2563EB;
+
+}
+
+
+/* =====================================================
+   EDITAR
+   ===================================================== */
+
+.tarjeta-tuc-btn-edit {
+
+    background: #FFF7ED;
+
+    color: #EA580C;
+
+}
+
+
+/* =====================================================
+   BADGES
+   ===================================================== */
+
+.tarjeta-tuc-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.tarjeta-tuc-badge-success {
+
+    background: #DCFCE7;
+
+    color: #15803D;
+
+}
+
+
+.tarjeta-tuc-badge-warning {
+
+    background: #FEF3C7;
+
+    color: #B45309;
+
+}
+
+
+.tarjeta-tuc-badge-danger {
+
+    background: #FEE2E2;
+
+    color: #B91C1C;
+
+}

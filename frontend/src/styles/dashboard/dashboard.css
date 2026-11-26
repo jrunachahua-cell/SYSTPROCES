@@ -1,0 +1,28 @@
+.dashboard-title {
+
+    margin-bottom: 30px;
+
+    font-size: 40px;
+
+    color: var(--text-primary);
+
+}
+
+.dashboard-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+
+}
+
+.dashboard-error {
+    color: #DC2626;
+    margin: 12px 0;
+}
+
+.dashboard [ref] {
+    scroll-margin-top: 90px;
+}
